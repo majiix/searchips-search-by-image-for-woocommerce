@@ -1,0 +1,2075 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Searchips Search By Image for WooCommerce\n"
+"POT-Creation-Date: 2026-11-17 13:22+0330\n"
+"PO-Revision-Date: 2026-11-17 13:22+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Generator: Poedit 2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: searchips-search-by-image-for-woocommerce.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: includes/class-tsbifw-admin.php:130 includes/class-tsbifw-search.php:187
+msgid "Searching..."
+msgstr "در حال جستجو..."
+
+#: includes/class-tsbifw-admin.php:131
+msgid "No matching products found."
+msgstr "محصول منطبقی یافت نشد."
+
+#: includes/class-tsbifw-admin.php:132 includes/class-tsbifw-search.php:188
+#: includes/class-tsbifw-search.php:560 includes/class-tsbifw-search.php:619
+#: includes/class-tsbifw-search.php:1013
+msgid "Search failed. Please try again."
+msgstr "جستجو ناموفق بود. لطفاً دوباره تلاش کنید."
+
+#: includes/class-tsbifw-admin.php:133
+msgid "View Product"
+msgstr "مشاهده محصول"
+
+#: includes/class-tsbifw-admin.php:134
+msgid "Add to Cart"
+msgstr "افزودن به سبد خرید"
+
+#: includes/class-tsbifw-admin.php:135
+msgid "Match:"
+msgstr "تطابق:"
+
+#: includes/class-tsbifw-admin.php:136 includes/class-tsbifw-admin.php:817
+msgid "View in Store Archive"
+msgstr "مشاهده در آرشیو فروشگاه"
+
+#: includes/class-tsbifw-admin.php:137
+msgid "Hidden from Catalog"
+msgstr "مخفی از کاتالوگ"
+
+#. translators: %d: Max upload size in MB
+#: includes/class-tsbifw-admin.php:139 includes/class-tsbifw-search.php:186
+#, php-format
+msgid "Drag and drop an image here or click to browse (Max size: %dMB)"
+msgstr ""
+"تصویری را اینجا بکشید و رها کنید یا برای انتخاب کلیک کنید (حداکثر حجم: %d "
+"مگابایت)"
+
+#: includes/class-tsbifw-admin.php:140
+msgid ""
+"Attention: You have changed the Search Strategy. You should Clear / Reset the "
+"index and perform a complete re-indexing for matches to work correctly."
+msgstr ""
+"توجه: استراتژی جستجو را تغییر داده‌اید. برای عملکرد صحیح تطابق‌ها، باید ایندکس را "
+"«پاک‌سازی / بازنشانی» کرده و ایندکس‌گذاری کامل را دوباره انجام دهید."
+
+#: includes/class-tsbifw-admin.php:141 includes/class-tsbifw-admin.php:807
+#: includes/class-tsbifw-search.php:189
+msgid "Start Search"
+msgstr "شروع جستجو"
+
+#. translators: %d: Max upload size in MB
+#: includes/class-tsbifw-admin.php:143 includes/class-tsbifw-search.php:192
+#, php-format
+msgid "Selected file is too large. Maximum allowed size is %dMB."
+msgstr "فایل انتخاب‌شده بیش از حد بزرگ است. حداکثر حجم مجاز %d مگابایت است."
+
+#: includes/class-tsbifw-admin.php:144
+msgid "Testing..."
+msgstr "در حال تست..."
+
+#: includes/class-tsbifw-admin.php:145 includes/class-tsbifw-admin.php:2117
+msgid "Test Connection"
+msgstr "تست اتصال"
+
+#: includes/class-tsbifw-admin.php:146
+msgid "Network error occurred while testing connection."
+msgstr "هنگام تست اتصال خطای شبکه رخ داد."
+
+#: includes/class-tsbifw-admin.php:158 includes/class-tsbifw-admin.php:159
+#: includes/class-tsbifw-search.php:184 includes/class-tsbifw-search.php:332
+msgid "Search by Image"
+msgstr "جستجو با تصویر"
+
+#: includes/class-tsbifw-admin.php:297
+msgid "WooCommerce Search by Image Settings"
+msgstr "تنظیمات جستجوی تصویری ووکامرس"
+
+#: includes/class-tsbifw-admin.php:303
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+#: includes/class-tsbifw-admin.php:306
+msgid "Styling"
+msgstr "ظاهر و استایل"
+
+#: includes/class-tsbifw-admin.php:309
+msgid "Product Indexer"
+msgstr "ایندکس‌گذار محصولات"
+
+#: includes/class-tsbifw-admin.php:312
+msgid "Test Search"
+msgstr "تست جستجو"
+
+#: includes/class-tsbifw-admin.php:315
+msgid "System Logs"
+msgstr "گزارش‌های سیستم"
+
+#: includes/class-tsbifw-admin.php:318
+msgid "Help & Setup Guide"
+msgstr "راهنما و راه‌اندازی"
+
+#: includes/class-tsbifw-admin.php:341 includes/class-tsbifw-admin.php:1615
+msgid "Strategy 1: Multimodal Vector Embeddings (Recommended)"
+msgstr "استراتژی ۱: امبدینگ برداری چندرسانه‌ای (پیشنهادی)"
+
+#: includes/class-tsbifw-admin.php:359
+msgid "AI Provider Gateway"
+msgstr "درگاه ارائه‌دهنده هوش مصنوعی"
+
+#: includes/class-tsbifw-admin.php:362
+msgid "Select the AI provider to power image search and indexing."
+msgstr "ارائه‌دهنده هوش مصنوعی را برای جستجوی تصویری و ایندکس‌گذاری انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:369
+msgid "Search Strategy"
+msgstr "استراتژی جستجو"
+
+#: includes/class-tsbifw-admin.php:378
+msgid "Select the underlying strategy for product indexing and searching."
+msgstr "استراتژی پایه برای ایندکس‌گذاری و جستجوی محصولات را انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:384
+msgid "Images to Index"
+msgstr "تصاویر برای ایندکس"
+
+#: includes/class-tsbifw-admin.php:389
+msgid "Product Featured Image"
+msgstr "تصویر شاخص محصول"
+
+#: includes/class-tsbifw-admin.php:393
+msgid "Select which images will be processed and indexed by the AI models."
+msgstr "انتخاب کنید کدام تصاویر توسط مدل‌های هوش مصنوعی پردازش و ایندکس شوند."
+
+#: includes/class-tsbifw-admin.php:400
+msgid "Auto-Index on Save"
+msgstr "ایندکس خودکار هنگام ذخیره"
+
+#: includes/class-tsbifw-admin.php:404
+msgid "Automatically index new products or image updates on publish/save"
+msgstr "ایندکس خودکار محصولات جدید یا به‌روزرسانی تصویر هنگام انتشار/ذخیره"
+
+#: includes/class-tsbifw-admin.php:406
+msgid "Immediately generates embeddings when a product is saved or updated."
+msgstr "بلافاصله پس از ذخیره یا به‌روزرسانی محصول، بردارهای امبدینگ را تولید می‌کند."
+
+#: includes/class-tsbifw-admin.php:412
+msgid "Media Library Integration"
+msgstr "یکپارچه‌سازی با کتابخانه رسانه"
+
+#: includes/class-tsbifw-admin.php:416
+msgid "Display Indexed Status column and filters in Media Library"
+msgstr "نمایش ستون «وضعیت ایندکس» و فیلترها در کتابخانه رسانه"
+
+#: includes/class-tsbifw-admin.php:418
+msgid ""
+"Shows an \"Indexed Status\" badge and filter dropdown in the WordPress Media "
+"Library list view. Disable to reduce database queries on stores with massive "
+"media collections."
+msgstr ""
+"نشان «وضعیت ایندکس» و منوی فیلتر را در نمای فهرست کتابخانه رسانه وردپرس نمایش "
+"می‌دهد. در فروشگاه‌هایی با آرشیو رسانه بسیار بزرگ می‌توانید برای کاهش کوئری‌های "
+"دیتابیس غیرفعال کنید."
+
+#: includes/class-tsbifw-admin.php:423
+msgid "Embeddings Model ID"
+msgstr "شناسه مدل امبدینگ (Embeddings)"
+
+#: includes/class-tsbifw-admin.php:428
+msgid "Select the embedding model ID for your chosen gateway."
+msgstr "شناسه مدل امبدینگ را برای درگاه انتخابی خود تعیین کنید."
+
+#: includes/class-tsbifw-admin.php:433
+msgid "Vision Model ID"
+msgstr "شناسه مدل بینایی (Vision)"
+
+#: includes/class-tsbifw-admin.php:438
+msgid "Select the vision model ID for your chosen gateway."
+msgstr "شناسه مدل بینایی را برای درگاه انتخابی خود تعیین کنید."
+
+#: includes/class-tsbifw-admin.php:443
+msgid "Sync Descriptions to Product Tags?"
+msgstr "همگام‌سازی توضیحات با برچسب‌های محصول؟"
+
+#: includes/class-tsbifw-admin.php:446
+msgid "No (Store in Custom Postmeta Only)"
+msgstr "خیر (فقط ذخیره در متادیتای سفارشی محصول)"
+
+#: includes/class-tsbifw-admin.php:447
+msgid "Yes (Append to WooCommerce Product Tags)"
+msgstr "بله (افزودن به برچسب‌های محصول ووکامرس)"
+
+#: includes/class-tsbifw-admin.php:449
+msgid ""
+"If enabled, descriptors are attached to standard product tags, allowing seamless "
+"standard theme/search filtering."
+msgstr ""
+"در صورت فعال‌سازی، توصیف‌ها به برچسب‌های استاندارد محصول متصل می‌شوند تا فیلتر و "
+"جستجوی عادی قالب نیز یکپارچه کار کند."
+
+#: includes/class-tsbifw-admin.php:454
+msgid "Exclude Products Below Match Percentage"
+msgstr "حذف محصولات با درصد تطابق کمتر از"
+
+#: includes/class-tsbifw-admin.php:457
+msgid ""
+"Exclude products from search results if their similarity match falls below this "
+"percentage. Recommended: 35% - 50%."
+msgstr ""
+"محصولاتی که درصد شباهت آن‌ها از این مقدار کمتر باشد از نتایج جستجو حذف می‌شوند. "
+"مقدار پیشنهادی: ۳۵٪ تا ۵۰٪."
+
+#: includes/class-tsbifw-admin.php:463
+msgid "Maximum Upload Size (MB)"
+msgstr "حداکثر حجم آپلود (مگابایت)"
+
+#: includes/class-tsbifw-admin.php:466
+msgid ""
+"Set the maximum file size for uploaded images in the frontend search overlay to "
+"prevent server memory exhaustion. Default: 2MB."
+msgstr ""
+"حداکثر حجم مجاز برای تصاویر آپلودشده در پنجره جستجوی بخش کاربری را تنظیم کنید تا "
+"از پر شدن حافظه سرور جلوگیری شود. پیش‌فرض: ۲ مگابایت."
+
+#: includes/class-tsbifw-admin.php:471
+msgid "Search Cache Expiry"
+msgstr "انقضای کش جستجو"
+
+#: includes/class-tsbifw-admin.php:480
+msgid "5 Minutes"
+msgstr "۵ دقیقه"
+
+#: includes/class-tsbifw-admin.php:481
+msgid "10 Minutes"
+msgstr "۱۰ دقیقه"
+
+#: includes/class-tsbifw-admin.php:484
+msgid ""
+"Choose how long the visual search queries and matching product IDs are stored "
+"temporarily on the server."
+msgstr ""
+"مدت زمان نگهداری موقت کوئری‌های جستجوی تصویری و شناسه‌های محصولات منطبق روی سرور "
+"را انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:490
+msgid "Auto-Inject Camera Icon?"
+msgstr "تزریق خودکار آیکون دوربین؟"
+
+#: includes/class-tsbifw-admin.php:493
+msgid "Yes (Inject into theme search forms automatically)"
+msgstr "بله (تزریق خودکار در فرم‌های جستجوی قالب)"
+
+#: includes/class-tsbifw-admin.php:494
+msgid "No (Render using [tsbifw_search_bar] shortcode manually)"
+msgstr "خیر (نمایش دستی با شورت‌کد [tsbifw_search_bar])"
+
+#: includes/class-tsbifw-admin.php:496
+msgid ""
+"Attempts to locate WooCommerce product search forms and insert a camera upload "
+"icon."
+msgstr ""
+"تلاش می‌کند فرم‌های جستجوی محصولات ووکامرس را پیدا کرده و آیکون دوربین آپلود تصویر "
+"را در آن‌ها قرار دهد."
+
+#: includes/class-tsbifw-admin.php:501
+msgid "Enable Background Cron Indexing?"
+msgstr "فعال‌سازی ایندکس پس‌زمینه (Cron)؟"
+
+#: includes/class-tsbifw-admin.php:504
+msgid ""
+"Automatically index new products and handle failed items in the background via "
+"WordPress Cron, without keeping the settings page open."
+msgstr ""
+"محصولات جدید را به‌صورت خودکار ایندکس کرده و موارد ناموفق را از طریق کرون وردپرس "
+"در پس‌زمینه پردازش می‌کند، بدون نیاز به باز نگه داشتن صفحه تنظیمات."
+
+#: includes/class-tsbifw-admin.php:509
+msgid "Cron Run Interval"
+msgstr "بازه زمانی اجرای کرون"
+
+#: includes/class-tsbifw-admin.php:520 includes/class-tsbifw-indexer.php:407
+msgid "Every 5 Minutes"
+msgstr "هر ۵ دقیقه"
+
+#: includes/class-tsbifw-admin.php:521 includes/class-tsbifw-indexer.php:411
+msgid "Every 15 Minutes"
+msgstr "هر ۱۵ دقیقه"
+
+#: includes/class-tsbifw-admin.php:522
+msgid "Hourly"
+msgstr "ساعتی"
+
+#: includes/class-tsbifw-admin.php:523
+msgid "Twice Daily"
+msgstr "دو بار در روز"
+
+#: includes/class-tsbifw-admin.php:524
+msgid "Daily"
+msgstr "روزانه"
+
+#: includes/class-tsbifw-admin.php:527
+msgid ""
+"Choose how frequently the background cron task should execute product indexing "
+"runs."
+msgstr ""
+"انتخاب کنید وظیفه کرون پس‌زمینه هر چند وقت یک‌بار ایندکس محصولات را اجرا کند."
+
+#: includes/class-tsbifw-admin.php:533
+msgid "Cron Batch Size"
+msgstr "اندازه دسته پردازش کرون"
+
+#: includes/class-tsbifw-admin.php:537
+msgid ""
+"Number of products to process in each background interval. Keep appropriate for "
+"your server resources."
+msgstr ""
+"تعداد محصولاتی که در هر نوبت اجرای پس‌زمینه پردازش می‌شوند. متناسب با منابع سرور "
+"تنظیم کنید."
+
+#: includes/class-tsbifw-admin.php:544
+msgid "Danger Zone"
+msgstr "منطقه خطر"
+
+#: includes/class-tsbifw-admin.php:548
+msgid "Delete all plugin data on uninstall"
+msgstr "حذف کامل داده‌های افزونه هنگام پاک‌سازی"
+
+#: includes/class-tsbifw-admin.php:549
+msgid ""
+"If checked, all product vectors, search logs, and settings will be permanently "
+"deleted from the database when you delete this plugin."
+msgstr ""
+"در صورت انتخاب، با حذف افزونه تمامی بردارهای محصولات، گزارش‌های جستجو و تنظیمات "
+"برای همیشه از پایگاه داده پاک خواهند شد."
+
+#: includes/class-tsbifw-admin.php:571
+msgid "Camera Icon Left Position"
+msgstr "فاصله چپ آیکون دوربین"
+
+#: includes/class-tsbifw-admin.php:574
+msgid "CSS left position offset for the camera icon (e.g. 14px or auto)."
+msgstr "مقدار CSS موقعیت left برای آیکون دوربین (مثلاً 14px یا auto)."
+
+#: includes/class-tsbifw-admin.php:579
+msgid "Camera Icon Right Position"
+msgstr "فاصله راست آیکون دوربین"
+
+#: includes/class-tsbifw-admin.php:582
+msgid "CSS right position offset for the camera icon (e.g. 14px or auto)."
+msgstr "مقدار CSS موقعیت right برای آیکون دوربین (مثلاً 14px یا auto)."
+
+#: includes/class-tsbifw-admin.php:587
+msgid "Camera Icon Size"
+msgstr "اندازه آیکون دوربین"
+
+#: includes/class-tsbifw-admin.php:590
+msgid "CSS size (width and height) for the camera icon (e.g. 20px, 24px, etc.)."
+msgstr "اندازه CSS (عرض و ارتفاع) برای آیکون دوربین (مثلاً 20px، 24px و غیره)."
+
+#: includes/class-tsbifw-admin.php:595
+msgid "Camera Icon Background Color"
+msgstr "رنگ پس‌زمینه آیکون دوربین"
+
+#: includes/class-tsbifw-admin.php:598
+msgid ""
+"CSS background color value for the camera icon (e.g. transparent, #ffffff, or "
+"rgba(255,255,255,0.8))."
+msgstr ""
+"مقدار رنگ پس‌زمینه CSS برای آیکون دوربین (مثلاً transparent، #ffffff یا "
+"rgba(255,255,255,0.8))."
+
+#: includes/class-tsbifw-admin.php:605
+msgid "Search Loading & Scanning Animation"
+msgstr "انیمیشن اسکن و بارگذاری جستجو"
+
+#: includes/class-tsbifw-admin.php:607
+msgid ""
+"Choose the visual scanning animation displayed to shoppers while visual AI "
+"analyzes an uploaded photo. Click any effect card below to preview the live "
+"animation."
+msgstr ""
+"انیمیشن اسکن بصری نمایش‌داده‌شده به خریداران هنگام تحلیل عکس آپلودی توسط هوش "
+"مصنوعی را انتخاب کنید. برای پیش‌نمایش زنده، روی هر کارت کلیک کنید."
+
+#: includes/class-tsbifw-admin.php:619
+msgid "Laser Sweep"
+msgstr "پویش لیزری"
+
+#: includes/class-tsbifw-admin.php:621
+msgid ""
+"Classic glowing neon laser line sweeping continuously up and down across the "
+"preview."
+msgstr "خط لیزری نئونی درخشان کلاسیک که پیوسته روی پیش‌نمایش بالا و پایین می‌رود."
+
+#: includes/class-tsbifw-admin.php:629
+msgid "Scanner Glow Accent Color"
+msgstr "رنگ درخشش اسکنر"
+
+#: includes/class-tsbifw-admin.php:633
+msgid ""
+"Custom accent color for lasers, reticles, radar sweeps, and glowing pulses "
+"(default: #6366f1)."
+msgstr ""
+"رنگ تاکیدی سفارشی برای لیزرها، هدف‌گیرها، موج رادار و پالس‌های نوری (پیش‌فرض: "
+"#6366f1)."
+
+#: includes/class-tsbifw-admin.php:643
+msgid "Live Scanner Preview"
+msgstr "پیش‌نمایش زنده اسکنر"
+
+#: includes/class-tsbifw-admin.php:644
+msgid "Pause or play animation"
+msgstr "توقف یا پخش انیمیشن"
+
+#: includes/class-tsbifw-admin.php:644
+msgid "Pause"
+msgstr "توقف"
+
+#: includes/class-tsbifw-admin.php:663
+msgid "Scanning visual features..."
+msgstr "در حال اسکن ویژگی‌های بصری..."
+
+#: includes/class-tsbifw-admin.php:678
+msgid "Product Indexer Status"
+msgstr "وضعیت ایندکس‌گذار محصولات"
+
+#. translators: %s: Active AI gateway label.
+#: includes/class-tsbifw-admin.php:682
+#, php-format
+msgid ""
+"To enable image search, all WooCommerce products must have their featured images "
+"processed and indexed by %s."
+msgstr ""
+"برای فعال‌سازی جستجوی تصویری، تصاویر شاخص همه محصولات ووکامرس باید توسط %s پردازش "
+"و ایندکس شوند."
+
+#: includes/class-tsbifw-admin.php:689
+msgid "Total Products"
+msgstr "کل محصولات"
+
+#: includes/class-tsbifw-admin.php:693
+msgid "Successfully Indexed"
+msgstr "ایندکس‌شده با موفقیت"
+
+#: includes/class-tsbifw-admin.php:697
+msgid "Skipped (No Image)"
+msgstr "رد شده (بدون تصویر)"
+
+#: includes/class-tsbifw-admin.php:701
+msgid "Errors / Failed"
+msgstr "خطا / ناموفق"
+
+#: includes/class-tsbifw-admin.php:710
+msgid "processed"
+msgstr "پردازش شده"
+
+#: includes/class-tsbifw-admin.php:717
+msgid "Start / Resume Indexing"
+msgstr "شروع / ادامه ایندکس‌گذاری"
+
+#: includes/class-tsbifw-admin.php:720
+msgid "Pause Indexing"
+msgstr "توقف موقت ایندکس‌گذاری"
+
+#: includes/class-tsbifw-admin.php:723
+msgid "Stop Indexing"
+msgstr "توقف کامل ایندکس‌گذاری"
+
+#: includes/class-tsbifw-admin.php:726
+msgid "Clear / Reset Index"
+msgstr "پاک‌سازی / بازنشانی ایندکس"
+
+#. translators: %s: Active AI gateway label.
+#: includes/class-tsbifw-admin.php:733
+#, php-format
+msgid ""
+"Please configure your %s credentials on the General Settings tab before running "
+"the indexer."
+msgstr ""
+"لطفاً پیش از اجرای ایندکس‌گذار، اطلاعات اتصال %s خود را در تب تنظیمات عمومی وارد و "
+"ذخیره کنید."
+
+#: includes/class-tsbifw-admin.php:742
+msgid "Indexing Output Logs"
+msgstr "گزارش خروجی ایندکس‌گذاری"
+
+#: includes/class-tsbifw-admin.php:743 includes/class-tsbifw-admin.php:866
+msgid "Copy Logs"
+msgstr "کپی گزارش‌ها"
+
+#: includes/class-tsbifw-admin.php:750
+msgid "Test Image Search similarity"
+msgstr "تست شباهت جستجوی تصویری"
+
+#: includes/class-tsbifw-admin.php:751
+msgid ""
+"Upload an image below to test search matching. The search will output matching "
+"WooCommerce products with their similarity scores."
+msgstr ""
+"برای تست تطابق جستجو، یک تصویر در زیر آپلود کنید. نتایج شامل محصولات منطبق "
+"ووکامرس همراه با امتیاز شباهت نمایش داده می‌شوند."
+
+#. translators: %s: Active AI gateway label.
+#: includes/class-tsbifw-admin.php:759
+#, php-format
+msgid ""
+"Please configure your %s credentials on the General Settings tab before using "
+"the test search."
+msgstr ""
+"لطفاً پیش از استفاده از تست جستجو، اطلاعات اتصال %s خود را در تب تنظیمات عمومی "
+"تنظیم کنید."
+
+#: includes/class-tsbifw-admin.php:766
+msgid "Include hidden catalog products (diagnostic)"
+msgstr "شامل کردن محصولات مخفی از کاتالوگ (عیب‌یابی)"
+
+#: includes/class-tsbifw-admin.php:776
+msgid "Drag and drop an image here or click to browse"
+msgstr "تصویری را اینجا بکشید و رها کنید یا برای انتخاب کلیک کنید"
+
+#: includes/class-tsbifw-admin.php:808 includes/class-tsbifw-search.php:190
+msgid "Select Another"
+msgstr "انتخاب تصویر دیگر"
+
+#: includes/class-tsbifw-admin.php:833
+msgid "Enable Logging?"
+msgstr "فعال‌سازی ثبت گزارش‌ها؟"
+
+#: includes/class-tsbifw-admin.php:836
+msgid ""
+"If enabled, settings updates, API calls, requests, and search queries will be "
+"saved to the database."
+msgstr ""
+"در صورت فعال‌سازی، تغییرات تنظیمات، فراخوانی‌های API، درخواست‌ها و کوئری‌های جستجو "
+"در پایگاه داده ذخیره می‌شوند."
+
+#: includes/class-tsbifw-admin.php:841
+msgid "Log Retention Period"
+msgstr "مدت نگهداری گزارش‌ها"
+
+#: includes/class-tsbifw-admin.php:845
+msgid "1 Day"
+msgstr "۱ روز"
+
+#: includes/class-tsbifw-admin.php:846
+msgid "3 Days"
+msgstr "۳ روز"
+
+#: includes/class-tsbifw-admin.php:847
+msgid "7 Days"
+msgstr "۷ روز"
+
+#: includes/class-tsbifw-admin.php:848
+msgid "14 Days"
+msgstr "۱۴ روز"
+
+#: includes/class-tsbifw-admin.php:849
+msgid "30 Days"
+msgstr "۳۰ روز"
+
+#: includes/class-tsbifw-admin.php:850
+msgid "Indefinitely (Keep all logs)"
+msgstr "نامحدود (نگهداری همه گزارش‌ها)"
+
+#: includes/class-tsbifw-admin.php:853
+msgid ""
+"Choose how long logs should be kept in the database before being automatically "
+"cleared."
+msgstr ""
+"انتخاب کنید گزارش‌ها چه مدت در پایگاه داده نگهداری شوند و پس از آن به‌صورت خودکار "
+"پاک شوند."
+
+#: includes/class-tsbifw-admin.php:858
+msgid "Save Log Settings"
+msgstr "ذخیره تنظیمات گزارش‌گیری"
+
+#: includes/class-tsbifw-admin.php:864
+msgid "Recorded Logs"
+msgstr "گزارش‌های ثبت‌شده"
+
+#: includes/class-tsbifw-admin.php:867
+msgid "Clear Logs"
+msgstr "پاک‌سازی گزارش‌ها"
+
+#: includes/class-tsbifw-admin.php:875
+msgid "No logs recorded yet."
+msgstr "هنوز هیچ گزارشی ثبت نشده است."
+
+#: includes/class-tsbifw-admin.php:883
+msgid "Timestamp"
+msgstr "زمان ثبت"
+
+#: includes/class-tsbifw-admin.php:884
+msgid "Message"
+msgstr "پیام"
+
+#: includes/class-tsbifw-admin.php:885
+msgid "Context / Metadata"
+msgstr "جزئیات / متادیتا"
+
+#: includes/class-tsbifw-admin.php:920
+msgid "Shortcode Usage"
+msgstr "نحوه استفاده از شورت‌کد"
+
+#: includes/class-tsbifw-admin.php:923
+msgid ""
+"To display the image search bar anywhere on your store front-end (e.g. pages, "
+"posts, or widgets), insert the following shortcode:"
+msgstr ""
+"برای نمایش نوار جستجوی تصویری در هر بخش از نمای کاربری فروشگاه (مانند برگه‌ها، "
+"نوشته‌ها یا ابزارک‌ها)، شورت‌کد زیر را قرار دهید:"
+
+#: includes/class-tsbifw-admin.php:925
+msgid ""
+"This shortcode outputs a complete, responsive product search form equipped with "
+"the camera upload icon."
+msgstr ""
+"این شورت‌کد یک فرم کامل و واکنش‌گرای جستجوی محصول مجهز به آیکون دوربین آپلود تصویر "
+"را نمایش می‌دهد."
+
+#: includes/class-tsbifw-admin.php:932
+msgid "Similarity Options Guide"
+msgstr "راهنمای تنظیمات شباهت"
+
+#: includes/class-tsbifw-admin.php:935
+msgid "Match Percentage Threshold"
+msgstr "حد نصاب درصد تطابق"
+
+#: includes/class-tsbifw-admin.php:936
+msgid "This controls the strictness of the similarity matching algorithm:"
+msgstr "این گزینه میزان سخت‌گیری الگوریتم تطابق شباهت را کنترل می‌کند:"
+
+#: includes/class-tsbifw-admin.php:938
+msgid "Higher (e.g., 55% - 70%)"
+msgstr "بالاتر (مثلاً ۵۵٪ تا ۷۰٪)"
+
+#: includes/class-tsbifw-admin.php:938
+msgid ""
+"Very strict matches. Only shows products that look almost identical to the query "
+"image."
+msgstr ""
+"تطابق بسیار سخت‌گیرانه. فقط محصولاتی را نمایش می‌دهد که از نظر ظاهری تقریباً یکسان "
+"با تصویر ارسالی هستند."
+
+#: includes/class-tsbifw-admin.php:939
+msgid "Lower (e.g., 30% - 40%)"
+msgstr "پایین‌تر (مثلاً ۳۰٪ تا ۴۰٪)"
+
+#: includes/class-tsbifw-admin.php:939
+msgid ""
+"Loose matching. Returns products with similar color schemes, shapes, or "
+"silhouettes."
+msgstr "تطابق منعطف‌تر. محصولاتی با ترکیب رنگ، فرم یا ظاهر کلی مشابه را برمی‌گرداند."
+
+#: includes/class-tsbifw-admin.php:946
+msgid "Search Strategies"
+msgstr "استراتژی‌های جستجو"
+
+#: includes/class-tsbifw-admin.php:949
+msgid "Strategy 1: Vector Embeddings"
+msgstr "استراتژی ۱: امبدینگ برداری"
+
+#: includes/class-tsbifw-admin.php:950
+msgid ""
+"Encodes products and uploaded search photos into numerical vectors, calculating "
+"similarity using normalized dot-product algebra. Fast, accurate, and recommended."
+msgstr ""
+"محصولات و تصاویر جستجوی آپلودشده را به بردارهای عددی تبدیل کرده و شباهت را با "
+"محاسبه ضرب نقطه‌ای نرمال‌سازی‌شده می‌سنجد. سریع، دقیق و پیشنهادی."
+
+#: includes/class-tsbifw-admin.php:951
+msgid "Strategy 2: Vision-to-Text"
+msgstr "استراتژی ۲: تبدیل تصویر به متن"
+
+#: includes/class-tsbifw-admin.php:952
+msgid ""
+"Generates textual descriptions of images on-the-fly and matches keywords using "
+"Jaccard similarity. Ideal for Vision-only providers like Groq or OpenAI."
+msgstr ""
+"به‌صورت لحظه‌ای توصیف متنی از تصاویر تولید کرده و کلیدواژه‌ها را با شاخص شباهت "
+"ژاکارد تطبیق می‌دهد. ایده‌آل برای ارائه‌دهندگان فقط-بینایی مانند Groq یا OpenAI."
+
+#: includes/class-tsbifw-admin.php:1028 includes/class-tsbifw-admin.php:1125
+#: includes/class-tsbifw-admin.php:1149 includes/class-tsbifw-admin.php:1192
+#: includes/class-tsbifw-admin.php:1301
+msgid "Unauthorized access."
+msgstr "دسترسی غیرمجاز."
+
+#: includes/class-tsbifw-admin.php:1062
+msgid "All products indexed successfully."
+msgstr "همه محصولات با موفقیت ایندکس شدند."
+
+#. translators: 1: Product title, 2: Error message
+#: includes/class-tsbifw-admin.php:1082
+#, php-format
+msgid "Failed to index \"%1$s\": %2$s"
+msgstr "خطا در ایندکس «%1$s»: %2$s"
+
+#. translators: %s: Product title
+#: includes/class-tsbifw-admin.php:1091
+#, php-format
+msgid "Skipped \"%s\" (No featured image found)"
+msgstr "رد شد: «%s» (تصویر شاخص یافت نشد)"
+
+#. translators: %s: Product title
+#: includes/class-tsbifw-admin.php:1097
+#, php-format
+msgid "Successfully indexed \"%s\""
+msgstr "«%s» با موفقیت ایندکس شد"
+
+#: includes/class-tsbifw-admin.php:1137
+msgid "All indexed metadata has been successfully cleared."
+msgstr "تمامی متادیتاهای ایندکس‌شده با موفقیت پاک شدند."
+
+#. translators: 1: Old schedule interval, 2: New schedule interval
+#: includes/class-tsbifw-admin.php:1227
+#, php-format
+msgid "Rescheduled background indexing cron event from %1$s to %2$s."
+msgstr "رویداد کرون ایندکس‌گذاری پس‌زمینه از %1$s به %2$s زمان‌بندی مجدد شد."
+
+#. translators: %s is the cron run interval display name.
+#: includes/class-tsbifw-admin.php:1233
+#, php-format
+msgid "Scheduled %s background indexing cron event."
+msgstr "رویداد کرون ایندکس‌گذاری پس‌زمینه (%s) زمان‌بندی شد."
+
+#. translators: %s is the option name key.
+#: includes/class-tsbifw-admin.php:1260
+#, php-format
+msgid "Setting updated: %s changed."
+msgstr "تنظیمات به‌روزرسانی شد: %s تغییر یافت."
+
+#. translators: %s is the option name key.
+#: includes/class-tsbifw-admin.php:1284
+#, php-format
+msgid "Setting added: %s set."
+msgstr "تنظیم اضافه شد: %s مقداردهی شد."
+
+#: includes/class-tsbifw-admin.php:1308
+msgid "All system logs have been successfully cleared."
+msgstr "همه گزارش‌های سیستم با موفقیت پاک شدند."
+
+#: includes/class-tsbifw-admin.php:1320
+msgid "Indexed Status"
+msgstr "وضعیت ایندکس"
+
+#: includes/class-tsbifw-admin.php:1341 includes/class-tsbifw-admin.php:1359
+msgid "Indexed"
+msgstr "ایندکس‌شده"
+
+#: includes/class-tsbifw-admin.php:1343 includes/class-tsbifw-admin.php:1360
+msgid "Not Indexed"
+msgstr "ایندکس‌نشده"
+
+#: includes/class-tsbifw-admin.php:1358
+msgid "All Indexed Statuses"
+msgstr "همه وضعیت‌های ایندکس"
+
+#. translators: 1: Old strategy, 2: New strategy
+#: includes/class-tsbifw-admin.php:1423
+#, php-format
+msgid ""
+"Search strategy changed from %1$s to %2$s. Scheduled background cron job to "
+"clear all existing index data."
+msgstr ""
+"استراتژی جستجو از %1$s به %2$s تغییر یافت. کار کرون پس‌زمینه برای پاک‌سازی داده‌های "
+"ایندکس قبلی زمان‌بندی شد."
+
+#: includes/class-tsbifw-admin.php:1584
+msgid ""
+"AI Provider changed: Your existing product image index was created with another "
+"provider and will not match queries accurately. Go to the Product Indexer tab, "
+"click \"Clear / Reset Index\", and re-index your products."
+msgstr ""
+"ارائه‌دهنده هوش مصنوعی تغییر کرد: ایندکس فعلی تصاویر محصولات شما با ارائه‌دهنده "
+"دیگری ساخته شده و با جستجوهای جدید دقیق تطابق نخواهد داشت. به تب «ایندکس‌گذار "
+"محصولات» بروید، روی «پاک‌سازی / بازنشانی ایندکس» کلیک کنید و محصولات خود را "
+"دوباره ایندکس نمایید."
+
+#: includes/class-tsbifw-admin.php:1585
+msgid ""
+"Custom Endpoint URL changed: Your existing product image index was generated "
+"against a different endpoint. Go to the Product Indexer tab, click \"Clear / "
+"Reset Index\", and re-index your products."
+msgstr ""
+"آدرس نقطه پایانی سفارشی تغییر کرد: ایندکس فعلی تصاویر محصولات شما با نقطه پایانی "
+"دیگری ساخته شده است. به تب «ایندکس‌گذار محصولات» بروید، روی «پاک‌سازی / بازنشانی "
+"ایندکس» کلیک کنید و محصولات را دوباره ایندکس نمایید."
+
+#: includes/class-tsbifw-admin.php:1586
+msgid ""
+"Embeddings Model changed: Your existing product index uses vectors from another "
+"model (mismatched vectors return 0% match or inaccurate results). Please click "
+"\"Clear / Reset Index\" and re-index your catalog."
+msgstr ""
+"مدل امبدینگ تغییر کرد: ایندکس فعلی محصولات شما از بردارهای مدل دیگری استفاده "
+"می‌کند (بردارهای ناهمگون نتیجه ۰٪ یا نامعتبر می‌دهند). لطفاً روی «پاک‌سازی / "
+"بازنشانی ایندکس» کلیک کرده و کاتالوگ را دوباره ایندکس کنید."
+
+#: includes/class-tsbifw-admin.php:1587
+msgid ""
+"Step 1 Vision Model changed: Because this provider uses a 2-step Vision-to-"
+"Vector pipeline, changing the vision model changes generated vectors. Please "
+"click \"Clear / Reset Index\" and re-index your catalog."
+msgstr ""
+"مدل بینایی مرحله ۱ تغییر کرد: از آنجا که این ارائه‌دهنده از مسیر دو مرحله‌ای تبدیل "
+"تصویر به بردار استفاده می‌کند، تغییر مدل بینایی بردارهای تولیدشده را تغییر می‌دهد. "
+"لطفاً روی «پاک‌سازی / بازنشانی ایندکس» کلیک کرده و کاتالوگ را دوباره ایندکس کنید."
+
+#: includes/class-tsbifw-admin.php:1593
+msgid "Action Required: Re-index Product Catalog"
+msgstr "اقدام لازم: ایندکس‌گذاری مجدد کاتالوگ محصولات"
+
+#: includes/class-tsbifw-admin.php:1599
+msgid "Go to Product Indexer"
+msgstr "رفتن به ایندکس‌گذار محصولات"
+
+#: includes/class-tsbifw-admin.php:1633
+msgid "OpenRouter API Key is required when OpenRouter is selected."
+msgstr "هنگام انتخاب OpenRouter، وارد کردن کلید API الزامی است."
+
+#: includes/class-tsbifw-admin.php:1655
+msgid "Match percentage threshold must be between 0 and 100."
+msgstr "حد نصاب درصد تطابق باید بین ۰ تا ۱۰۰ باشد."
+
+#: includes/class-tsbifw-admin.php:1700
+msgid "Cron batch size must be a positive number."
+msgstr "اندازه دسته پردازش کرون باید یک عدد مثبت باشد."
+
+#: includes/class-tsbifw-admin.php:1852
+msgid "Laser Line (Default)"
+msgstr "خط لیزری (پیش‌فرض)"
+
+#: includes/class-tsbifw-admin.php:1879
+msgid "Maximum upload size must be a positive number."
+msgstr "حداکثر حجم آپلود باید یک عدد مثبت باشد."
+
+#: includes/class-tsbifw-admin.php:1898 includes/class-tsbifw-search.php:984
+msgid "AI Vision Reticle"
+msgstr "هدف‌گیر بینایی هوش مصنوعی"
+
+#: includes/class-tsbifw-admin.php:1899
+msgid "Military-grade target locking brackets with crosshairs and tag metadata."
+msgstr "کادر قفل هدف پیشرفته با خطوط متقاطع و برچسب اطلاعات."
+
+#: includes/class-tsbifw-admin.php:1903 includes/class-tsbifw-search.php:985
+msgid "Sonar Radar Sweep"
+msgstr "پویش رادار سونار"
+
+#: includes/class-tsbifw-admin.php:1904
+msgid "Circular sonar sweep with expanding concentric rings and target dots."
+msgstr "پویش دایره‌ای سونار همراه با حلقه‌های هم‌مرکز در حال گسترش و نقاط هدف."
+
+#: includes/class-tsbifw-admin.php:1908 includes/class-tsbifw-search.php:986
+msgid "Digital Mesh Grid"
+msgstr "شبکه مش دیجیتال"
+
+#: includes/class-tsbifw-admin.php:1909
+msgid "Tron-style 3D perspective grid wireframe with streaming coordinate dots."
+msgstr "شبکه سه‌بعدی وایرفریم پرسپکتیو به سبک ترون با نقاط مختصات متحرک."
+
+#: includes/class-tsbifw-admin.php:1913 includes/class-tsbifw-search.php:987
+msgid "Concentric Ripple"
+msgstr "موج هم‌مرکز"
+
+#: includes/class-tsbifw-admin.php:1914
+msgid "Smooth organic water-ripple wave pulse propagating from photo center."
+msgstr "پالس موج نرم شبیه موج آب که از مرکز تصویر به بیرون پخش می‌شود."
+
+#: includes/class-tsbifw-admin.php:1918 includes/class-tsbifw-search.php:988
+msgid "Luxury Hologram"
+msgstr "هولوگرام لوکس"
+
+#: includes/class-tsbifw-admin.php:1919
+msgid "Iridescent chromatic prism light shimmer with diamond glint particles."
+msgstr "درخشش منشوری رنگین‌کمانی با ذرات نورانی الماس‌گونه."
+
+#: includes/class-tsbifw-admin.php:1985
+msgid "Visual Search Analytics:"
+msgstr "تحلیل و آمار جستجوی تصویری:"
+
+#: includes/class-tsbifw-admin.php:1986
+msgid "Track image queries, click-through rate (CTR), & zero-result demand"
+msgstr "ردیابی جستجوهای تصویری، نرخ کلیک (CTR) و نیازهای بدون نتیجه"
+
+#: includes/class-tsbifw-admin.php:1990
+msgid "Product Gallery Images:"
+msgstr "تصاویر گالری محصول:"
+
+#: includes/class-tsbifw-admin.php:1991
+msgid "Index every product gallery photo for accurate multi-angle matching"
+msgstr "ایندکس تمامی تصاویر گالری محصول برای تطابق دقیق از زوایای مختلف"
+
+#: includes/class-tsbifw-admin.php:1995
+msgid "Variation Images Indexing:"
+msgstr "ایندکس تصاویر متغیرهای محصول:"
+
+#: includes/class-tsbifw-admin.php:1996
+msgid "Match exact shopper photos to specific color & style variants"
+msgstr "تطبیق دقیق عکس خریدار با رنگ و مدل خاص هر متغیر"
+
+#: includes/class-tsbifw-admin.php:2000
+msgid "Smart Image Hashing (MD5):"
+msgstr "هش‌گذاری هوشمند تصاویر (MD5):"
+
+#: includes/class-tsbifw-admin.php:2001
+msgid "Skip unchanged product images on save to slash AI API costs"
+msgstr "رد کردن تصاویر تغییرنیافته هنگام ذخیره برای کاهش چشمگیر هزینه‌های API"
+
+#: includes/class-tsbifw-admin.php:2005
+msgid "Excluded Categories Filter:"
+msgstr "فیلتر دسته‌بندی‌های مستثنا:"
+
+#: includes/class-tsbifw-admin.php:2006
+msgid "Exclude digital, service, or non-physical categories from indexing"
+msgstr "حذف دسته‌بندی‌های دیجیتال، خدماتی یا غیرفیزیکی از ایندکس‌گذاری"
+
+#: includes/class-tsbifw-admin.php:2010
+msgid "Mobile Camera Instant Capture:"
+msgstr "عکاسی آنی با دوربین موبایل:"
+
+#: includes/class-tsbifw-admin.php:2011
+msgid "Let shoppers snap live product photos right from their phones"
+msgstr "امکان ثبت عکس زنده از محصول مستقیماً با دوربین گوشی برای خریداران"
+
+#: includes/class-tsbifw-admin.php:2015
+msgid "Similarity Score Boost:"
+msgstr "تقویت امتیاز شباهت:"
+
+#: includes/class-tsbifw-admin.php:2016
+msgid "Promote featured & on-sale products higher in visual results"
+msgstr "ارتقای رتبه محصولات ویژه و تخفیف‌دار در نتایج جستجوی تصویری"
+
+#: includes/class-tsbifw-admin.php:2020
+msgid "1-Minute Background Cron:"
+msgstr "کرون پس‌زمینه ۱ دقیقه‌ای:"
+
+#: includes/class-tsbifw-admin.php:2021
+msgid "Auto-index new & updated products every minute without delays"
+msgstr "ایندکس خودکار محصولات جدید و به‌روزشده هر یک دقیقه بدون تاخیر"
+
+#: includes/class-tsbifw-admin.php:2025
+msgid "Extended Search Cache (Up to 24h):"
+msgstr "کش جستجوی توسعه‌یافته (تا ۲۴ ساعت):"
+
+#: includes/class-tsbifw-admin.php:2026
+msgid "Cache results for 30m, 1h, 2h, or 24h to speed up repeat queries"
+msgstr "ذخیره نتایج تا ۳۰ دقیقه، ۱، ۲ یا ۲۴ ساعت برای افزایش سرعت جستجوهای تکراری"
+
+#: includes/class-tsbifw-admin.php:2045 includes/class-tsbifw-admin.php:2069
+msgid "Upgrade to Pro"
+msgstr "ارتقا به نسخه حرفه‌ای (Pro)"
+
+#: includes/class-tsbifw-admin.php:2047
+msgid "PRO EDITION"
+msgstr "نسخه حرفه‌ای (PRO)"
+
+#: includes/class-tsbifw-admin.php:2051
+msgid ""
+"Unlock higher accuracy, lower API bills, and deeper store insights with Pro-"
+"exclusive features:"
+msgstr ""
+"با امکانات اختصاصی نسخه حرفه‌ای، دقت بالاتر، هزینه کمتر API و تحلیل‌های عمیق‌تر "
+"فروشگاه را فعال کنید:"
+
+#. translators: %s: Active AI provider name.
+#: includes/class-tsbifw-admin.php:2093
+#, php-format
+msgid ""
+"When visitors use the Search by Image feature, their uploaded image or photo is "
+"sent securely to the configured AI provider (%s) to process product similarity "
+"matching."
+msgstr ""
+"هنگامی که بازدیدکنندگان از قابلیت جستجو با تصویر استفاده می‌کنند، تصویر یا عکس "
+"آپلودشده آن‌ها به‌صورت امن برای پردازش تطابق شباهت محصولات به ارائه‌دهنده هوش "
+"مصنوعی پیکربندی‌شده (%s) ارسال می‌شود."
+
+#: includes/class-tsbifw-admin.php:2096
+msgid ""
+"Uploaded search images are processed in transit and are not permanently retained "
+"or linked to personal account data by the search system."
+msgstr ""
+"تصاویر جستجوی آپلودشده صرفاً در لحظه پردازش می‌شوند و توسط سیستم جستجو به‌طور دائمی "
+"نگهداری یا به داده‌های حساب کاربری متصل نمی‌شوند."
+
+#. Plugin Name of the plugin/theme
+#: includes/class-tsbifw-admin.php:2100
+msgid "Searchips Search By Image for WooCommerce"
+msgstr "جستجوی تصویری Searchips برای ووکامرس"
+
+#: includes/class-tsbifw-admin.php:2126
+msgid "Enter your OpenRouter API key."
+msgstr "کلید API سرویس OpenRouter خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2127
+msgid "Enter your private OpenAI API Key."
+msgstr "کلید API اختصاصی OpenAI خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2128
+msgid "Enter your Google AI Studio Gemini API Key."
+msgstr "کلید API سرویس Google AI Studio Gemini خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2129
+msgid "Enter your Jina AI API key (includes 10M free tokens on signup)."
+msgstr ""
+"کلید API سرویس Jina AI خود را وارد کنید (شامل ۱۰ میلیون توکن رایگان هنگام "
+"ثبت‌نام)."
+
+#: includes/class-tsbifw-admin.php:2130
+msgid "Enter your Voyage AI API key (includes 200M free tokens for new accounts)."
+msgstr ""
+"کلید API سرویس Voyage AI خود را وارد کنید (شامل ۲۰۰ میلیون توکن رایگان برای "
+"حساب‌های جدید)."
+
+#: includes/class-tsbifw-admin.php:2131
+msgid "Enter your Cohere API key (supports multimodal Embed v4.0)."
+msgstr ""
+"کلید API سرویس Cohere خود را وارد کنید (پشتیبان مدل چندرسانه‌ای Embed v4.0)."
+
+#: includes/class-tsbifw-admin.php:2132
+msgid "Enter your Groq API key (fast Llama Vision inference for Strategy 2)."
+msgstr ""
+"کلید API سرویس Groq خود را وارد کنید (استنتاج سریع Llama Vision برای استراتژی ۲)."
+
+#: includes/class-tsbifw-admin.php:2133
+msgid "Enter your AvalAI API key (supports Gemini Embedding 2 & Vision chat)."
+msgstr ""
+"کلید API سرویس اول‌ای‌آی (AvalAI) خود را وارد کنید (پشتیبان Gemini Embedding 2 و "
+"چت بینایی)."
+
+#: includes/class-tsbifw-admin.php:2134
+msgid "Enter your GapGPT API key."
+msgstr "کلید API سرویس GapGPT خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2135
+msgid ""
+"Enter your NVIDIA NIM API key (starts with nvapi-). Includes free developer "
+"credits."
+msgstr ""
+"کلید API سرویس NVIDIA NIM خود را وارد کنید (با nvapi- شروع می‌شود و شامل اعتبار "
+"رایگان توسعه‌دهنده است)."
+
+#: includes/class-tsbifw-admin.php:2136
+msgid "Enter your Mistral AI (La Plateforme) API key."
+msgstr "کلید API سرویس Mistral AI (La Plateforme) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2137
+msgid "Enter your Together AI API key."
+msgstr "کلید API سرویس Together AI خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2138
+msgid "Enter your Fireworks AI API key."
+msgstr "کلید API سرویس Fireworks AI خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2139
+msgid "Enter your TwelveLabs API key for Marengo multimodal embeddings."
+msgstr ""
+"کلید API سرویس TwelveLabs خود را برای امبدینگ چندرسانه‌ای Marengo وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2140
+msgid "Enter your xAI API key for Grok vision chat (Strategy 2)."
+msgstr "کلید API سرویس xAI خود را برای چت بینایی Grok (استراتژی ۲) وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2141
+msgid "Enter your Alibaba Cloud Model Studio (DashScope) API key for Qwen-VL."
+msgstr ""
+"کلید API سرویس Alibaba Cloud Model Studio (DashScope) خود را برای Qwen-VL وارد "
+"کنید."
+
+#: includes/class-tsbifw-admin.php:2142
+msgid ""
+"Enter your Cloudflare Workers AI API token (requires Workers AI Read permission)."
+msgstr ""
+"توکن API سرویس Cloudflare Workers AI خود را وارد کنید (نیازمند دسترسی Workers AI "
+"Read)."
+
+#: includes/class-tsbifw-admin.php:2143
+msgid ""
+"Enter your ArvanCloud AIaaS API key (the \"apikey \" header prefix is added "
+"automatically)."
+msgstr ""
+"کلید API سرویس ابر آروان (ArvanCloud AIaaS) خود را وارد کنید (پیشوند هدر "
+"\"apikey \" به‌طور خودکار اضافه می‌شود)."
+
+#: includes/class-tsbifw-admin.php:2144
+msgid "Enter your MetisAI API key."
+msgstr "کلید API سرویس متیس (MetisAI) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2145
+msgid "Enter your Liara AI API key."
+msgstr "کلید API سرویس هوش مصنوعی لیارا (Liara AI) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2146
+msgid "Enter your HeroAI API key."
+msgstr "کلید API سرویس HeroAI خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2147
+msgid "Enter your TalkBot API key."
+msgstr "کلید API سرویس تاک‌بات (TalkBot) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2148
+msgid "Enter your CupAI API key."
+msgstr "کلید API سرویس کاپ‌ای‌آی (CupAI) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2149
+msgid "Enter your Hooshang AI API key."
+msgstr "کلید API سرویس هوشنگ (Hooshang AI) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2150
+msgid "Enter your Hormouz AI API key."
+msgstr "کلید API سرویس هرمز (Hormouz AI) خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2151
+msgid ""
+"Enter the API key for your custom endpoint (leave blank or use \"ollama\" for "
+"local Ollama)."
+msgstr ""
+"کلید API نقطه پایانی سفارشی خود را وارد کنید (برای Ollama محلی خالی بگذارید یا "
+"\"ollama\" بنویسید)."
+
+#: includes/class-tsbifw-admin.php:2162
+msgid "Cloudflare Account ID"
+msgstr "شناسه حساب کلودفلر (Account ID)"
+
+#: includes/class-tsbifw-admin.php:2165
+msgid ""
+"Found on the right sidebar of your Cloudflare Dashboard overview or Workers & "
+"Pages URL."
+msgstr ""
+"در نوار کناری سمت راست پیشخوان داشبورد Cloudflare یا در آدرس Workers & Pages "
+"یافت می‌شود."
+
+#: includes/class-tsbifw-admin.php:2176
+msgid "Custom Base URL"
+msgstr "آدرس پایه سفارشی (Base URL)"
+
+#: includes/class-tsbifw-admin.php:2180
+msgid "Ollama (Local)"
+msgstr "Ollama (محلی)"
+
+#: includes/class-tsbifw-admin.php:2182
+msgid ""
+"OpenAI-compatible /v1 base URL (HTTPS required for remote servers; HTTP allowed "
+"for localhost)."
+msgstr ""
+"آدرس پایه /v1 سازگار با OpenAI (برای سرورهای از راه دور HTTPS الزامی است؛ برای "
+"localhost استفاده از HTTP مجاز است)."
+
+#: includes/class-tsbifw-admin.php:2186
+msgid "Custom Model Overrides (Optional)"
+msgstr "بازنویسی دستی مدل‌ها (اختیاری)"
+
+#: includes/class-tsbifw-admin.php:2188
+msgid "Embeddings model (e.g. openai/text-embedding-3-small)"
+msgstr "مدل امبدینگ (مثلاً openai/text-embedding-3-small)"
+
+#: includes/class-tsbifw-admin.php:2189
+msgid "Vision model (e.g. openai/gpt-4o-mini or llava)"
+msgstr "مدل بینایی (مثلاً openai/gpt-4o-mini یا llava)"
+
+#: includes/class-tsbifw-admin.php:2190
+msgid ""
+"If set, overrides the dropdown model IDs above when using a custom OpenAI-"
+"compatible provider."
+msgstr ""
+"در صورت پر کردن، هنگام استفاده از ارائه‌دهنده سفارشی سازگار با OpenAI جایگزین "
+"شناسه مدل‌های فهرست بالا می‌شود."
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-admin.php:2199
+#, php-format
+msgid "%s API Key"
+msgstr "کلید API سرویس %s"
+
+#: includes/class-tsbifw-admin.php:2228
+msgid ""
+"This provider does not offer an embeddings endpoint. Please switch to Strategy 2 "
+"(Vision-to-Text)."
+msgstr ""
+"این ارائه‌دهنده نقطه پایانی امبدینگ ارائه نمی‌دهد. لطفاً به استراتژی ۲ (تبدیل تصویر "
+"به متن) تغییر دهید."
+
+#: includes/class-tsbifw-admin.php:2229 includes/class-tsbifw-admin.php:2239
+msgid "Switch to Strategy 2"
+msgstr "تغییر به استراتژی ۲"
+
+#: includes/class-tsbifw-admin.php:2233
+msgid ""
+"This provider is multimodal embeddings-only and does not support Vision-to-Text "
+"chat. Please switch to Strategy 1."
+msgstr ""
+"این ارائه‌دهنده فقط امبدینگ چندرسانه‌ای ارائه می‌دهد و از چت تصویر به متن پشتیبانی "
+"نمی‌کند. لطفاً به استراتژی ۱ تغییر دهید."
+
+#: includes/class-tsbifw-admin.php:2234
+msgid "Switch to Strategy 1"
+msgstr "تغییر به استراتژی ۱"
+
+#: includes/class-tsbifw-admin.php:2238
+msgid ""
+"Note: This gateway has no native image-embedding endpoint, so Strategy 1 runs a "
+"2-step Vision-to-Vector pipeline (Vision model + Text Embedding model). Or "
+"switch to Strategy 2 for single-call Vision-to-Text."
+msgstr ""
+"نکته: این درگاه نقطه پایانی بومی امبدینگ تصویر ندارد؛ بنابراین استراتژی ۱ یک "
+"مسیر دو مرحله‌ای تبدیل تصویر به بردار (مدل بینایی + مدل امبدینگ متنی) اجرا می‌کند. "
+"همچنین می‌توانید برای فراخوانی تک‌مرحله‌ای، به استراتژی ۲ بروید."
+
+#: includes/class-tsbifw-admin.php:2248 includes/class-tsbifw-admin.php:2332
+msgid "Strategy 1 & 2"
+msgstr "استراتژی ۱ و ۲"
+
+#: includes/class-tsbifw-admin.php:2252
+msgid "Visit openrouter.ai and sign in or create an account."
+msgstr "به openrouter.ai بروید و وارد شوید یا حساب بسازید."
+
+#: includes/class-tsbifw-admin.php:2253
+msgid "Open Keys and click \"Create Key\", then copy the secret key."
+msgstr ""
+"بخش Keys را باز کرده و روی «Create Key» کلیک کنید، سپس کلید محرمانه را کپی "
+"نمایید."
+
+#: includes/class-tsbifw-admin.php:2254
+msgid "Select \"OpenRouter\" in General Settings and paste your key."
+msgstr "در تنظیمات عمومی «OpenRouter» را انتخاب کرده و کلید خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2255
+msgid ""
+"Recommended model: \"google/gemini-embedding-2\" (Strategy 1) or \"google/"
+"gemini-2.5-flash\" (Strategy 2)."
+msgstr ""
+"مدل پیشنهادی: \"google/gemini-embedding-2\" (استراتژی ۱) یا \"google/gemini-2.5-"
+"flash\" (استراتژی ۲)."
+
+#: includes/class-tsbifw-admin.php:2260 includes/class-tsbifw-admin.php:2344
+#: includes/class-tsbifw-admin.php:2366 includes/class-tsbifw-admin.php:2377
+#: includes/class-tsbifw-admin.php:2388 includes/class-tsbifw-admin.php:2441
+#: includes/class-tsbifw-admin.php:2452 includes/class-tsbifw-admin.php:2463
+#: includes/class-tsbifw-admin.php:2474 includes/class-tsbifw-admin.php:2485
+#: includes/class-tsbifw-admin.php:2496 includes/class-tsbifw-admin.php:2507
+#: includes/class-tsbifw-admin.php:2518 includes/class-tsbifw-admin.php:2529
+msgid "Strategy 1 (2-Step) & Strategy 2"
+msgstr "استراتژی ۱ (دو مرحله‌ای) و استراتژی ۲"
+
+#: includes/class-tsbifw-admin.php:2264
+msgid "Sign in to platform.openai.com and add billing credit if needed."
+msgstr "وارد platform.openai.com شوید و در صورت نیاز حساب خود را شارژ کنید."
+
+#: includes/class-tsbifw-admin.php:2265
+msgid "Navigate to API Keys, click \"Create new secret key\", and copy it."
+msgstr ""
+"به بخش API Keys بروید، روی «Create new secret key» کلیک کرده و کلید را کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2266
+msgid "Select \"OpenAI Direct\" and paste your key into the OpenAI API Key field."
+msgstr ""
+"گزینه «OpenAI Direct» را انتخاب کرده و کلید خود را در فیلد کلید API وارد نمایید."
+
+#: includes/class-tsbifw-admin.php:2267
+msgid ""
+"Use Strategy 2 with \"gpt-4o-mini\" for single-call matching, or Strategy 1 for "
+"2-step Vision-to-Vector (\"gpt-4o-mini\" + \"text-embedding-3-small\")."
+msgstr ""
+"برای تطابق تک‌مرحله‌ای از استراتژی ۲ با \"gpt-4o-mini\" استفاده کنید، یا از "
+"استراتژی ۱ برای مسیر دو مرحله‌ای (\"gpt-4o-mini\" + \"text-embedding-3-small\")."
+
+#: includes/class-tsbifw-admin.php:2272
+msgid "Strategy 1 & 2 (Free Tier Available)"
+msgstr "استراتژی ۱ و ۲ (دارای پلن رایگان)"
+
+#: includes/class-tsbifw-admin.php:2276
+msgid "Visit Google AI Studio and sign in with your Google account."
+msgstr "به Google AI Studio بروید و با حساب گوگل خود وارد شوید."
+
+#: includes/class-tsbifw-admin.php:2277
+msgid "Click \"Create API key\" and select or create a Google Cloud project."
+msgstr ""
+"روی «Create API key» کلیک کرده و یک پروژه Google Cloud انتخاب یا ایجاد کنید."
+
+#: includes/class-tsbifw-admin.php:2278
+msgid "Select \"Google Gemini Direct\" and paste your API key."
+msgstr "گزینه «Google Gemini Direct» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2279
+msgid ""
+"Recommended model: \"gemini-embedding-2\" (Strategy 1) or \"gemini-2.5-flash"
+"\" (Strategy 2)."
+msgstr ""
+"مدل پیشنهادی: \"gemini-embedding-2\" (استراتژی ۱) یا \"gemini-2.5-flash"
+"\" (استراتژی ۲)."
+
+#: includes/class-tsbifw-admin.php:2284
+msgid "Strategy 1 Only (10M Free Tokens)"
+msgstr "فقط استراتژی ۱ (۱۰ میلیون توکن رایگان)"
+
+#: includes/class-tsbifw-admin.php:2288
+msgid ""
+"Open jina.ai/embeddings and create a free account (no credit card required for "
+"10M free tokens)."
+msgstr ""
+"وارد jina.ai/embeddings شوید و یک حساب رایگان بسازید (برای ۱۰ میلیون توکن رایگان "
+"نیازی به کارت بانکی نیست)."
+
+#: includes/class-tsbifw-admin.php:2289
+msgid "Copy your API key from the Jina AI dashboard."
+msgstr "کلید API خود را از داشبورد Jina AI کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2290
+msgid ""
+"Select \"Jina AI\" in General Settings with Strategy 1 (Multimodal Vector "
+"Embeddings)."
+msgstr ""
+"در تنظیمات عمومی «Jina AI» را همراه با استراتژی ۱ (امبدینگ برداری چندرسانه‌ای) "
+"انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:2291
+msgid "Recommended model: \"jina-clip-v2\" or \"jina-embeddings-v5-omni-small\"."
+msgstr "مدل پیشنهادی: \"jina-clip-v2\" یا \"jina-embeddings-v5-omni-small\"."
+
+#: includes/class-tsbifw-admin.php:2296
+msgid "Strategy 1 Only (200M Free Tokens)"
+msgstr "فقط استراتژی ۱ (۲۰۰ میلیون توکن رایگان)"
+
+#: includes/class-tsbifw-admin.php:2300
+msgid "Sign up at dash.voyageai.com to receive 200M free tokens."
+msgstr "برای دریافت ۲۰۰ میلیون توکن رایگان در dash.voyageai.com ثبت‌نام کنید."
+
+#: includes/class-tsbifw-admin.php:2301
+msgid "Generate an API key from your Voyage AI console."
+msgstr "از کنسول Voyage AI یک کلید API بسازید."
+
+#: includes/class-tsbifw-admin.php:2302
+msgid "Select \"Voyage AI\" in General Settings with Strategy 1."
+msgstr "در تنظیمات عمومی «Voyage AI» را با استراتژی ۱ انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:2303
+msgid "Recommended model: \"voyage-multimodal-3.5\"."
+msgstr "مدل پیشنهادی: \"voyage-multimodal-3.5\"."
+
+#: includes/class-tsbifw-admin.php:2308
+msgid "Strategy 1 Only"
+msgstr "فقط استراتژی ۱"
+
+#: includes/class-tsbifw-admin.php:2312
+msgid "Log in at dashboard.cohere.com and open API Keys."
+msgstr "وارد dashboard.cohere.com شوید و بخش API Keys را باز کنید."
+
+#: includes/class-tsbifw-admin.php:2313
+msgid "Copy a Trial key (1,000 calls/month) or Production key."
+msgstr "یک کلید Trial (۱۰۰۰ درخواست در ماه) یا کلید Production کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2314
+msgid "Select \"Cohere\" in General Settings with Strategy 1."
+msgstr "در تنظیمات عمومی «Cohere» را با استراتژی ۱ انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:2315
+msgid "Recommended model: \"embed-v4.0\"."
+msgstr "مدل پیشنهادی: \"embed-v4.0\"."
+
+#: includes/class-tsbifw-admin.php:2320 includes/class-tsbifw-admin.php:2432
+msgid "Strategy 2 Only (Free Tier Available)"
+msgstr "فقط استراتژی ۲ (دارای پلن رایگان)"
+
+#: includes/class-tsbifw-admin.php:2324
+msgid "Sign in at console.groq.com and open API Keys."
+msgstr "وارد console.groq.com شوید و بخش API Keys را باز کنید."
+
+#: includes/class-tsbifw-admin.php:2325
+msgid "Click \"Create API Key\" and paste it into the Groq API Key field."
+msgstr ""
+"روی «Create API Key» کلیک کرده و آن را در فیلد کلید API سرویس Groq قرار دهید."
+
+#: includes/class-tsbifw-admin.php:2326
+msgid ""
+"Set Search Strategy to \"Strategy 2: Vision-to-Text Description Search\" (Groq "
+"does not offer an embeddings endpoint)."
+msgstr ""
+"استراتژی جستجو را روی «استراتژی ۲: جستجوی توصیفی تصویر به متن» تنظیم کنید (Groq "
+"نقطه پایانی امبدینگ ارائه نمی‌دهد)."
+
+#: includes/class-tsbifw-admin.php:2327
+msgid "Recommended model: \"meta-llama/llama-4-scout-17b-16e-instruct\"."
+msgstr "مدل پیشنهادی: \"meta-llama/llama-4-scout-17b-16e-instruct\"."
+
+#: includes/class-tsbifw-admin.php:2336
+msgid "Sign in to your AvalAI panel and top up your credit if needed."
+msgstr "وارد پنل اول‌ای‌آی (AvalAI) خود شوید و در صورت نیاز اعتبار خود را شارژ کنید."
+
+#: includes/class-tsbifw-admin.php:2337
+msgid ""
+"Create an API key from your dashboard and paste it into the AvalAI API Key field."
+msgstr ""
+"از داشبورد خود یک کلید API بسازید و در فیلد کلید API سرویس AvalAI وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2338
+msgid ""
+"For Strategy 1, choose \"gemini-embedding-2\" (uses native multimodal :"
+"embedContent)."
+msgstr ""
+"برای استراتژی ۱، مدل \"gemini-embedding-2\" را انتخاب کنید (از :embedContent "
+"چندرسانه‌ای بومی استفاده می‌کند)."
+
+#: includes/class-tsbifw-admin.php:2339
+msgid ""
+"For Strategy 2, choose \"gemini-2.5-flash\", \"gpt-4o-mini\", or any vision "
+"model returned in the dropdown."
+msgstr ""
+"برای استراتژی ۲، مدل \"gemini-2.5-flash\"، \"gpt-4o-mini\" یا هر مدل بینایی "
+"موجود در لیست کشویی را انتخاب کنید."
+
+#: includes/class-tsbifw-admin.php:2348
+msgid "Sign in to gapgpt.app and create an API key in your developer panel."
+msgstr "وارد gapgpt.app شوید و در پنل توسعه‌دهنده یک کلید API بسازید."
+
+#: includes/class-tsbifw-admin.php:2349
+msgid "Select \"GapGPT\" in General Settings and paste your API key."
+msgstr "در تنظیمات عمومی «GapGPT» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2350
+msgid ""
+"Recommended: Strategy 2 with \"gpt-4o-mini\" or Strategy 1 (2-step Vision-to-"
+"Vector with \"gpt-4o-mini\" + \"text-embedding-3-small\")."
+msgstr ""
+"پیشنهادی: استراتژی ۲ با \"gpt-4o-mini\" یا استراتژی ۱ (مسیر دو مرحله‌ای با "
+"\"gpt-4o-mini\" + \"text-embedding-3-small\")."
+
+#: includes/class-tsbifw-admin.php:2355
+msgid "Strategy 1 & 2 (Free Credits Available)"
+msgstr "استراتژی ۱ و ۲ (دارای اعتبار رایگان)"
+
+#: includes/class-tsbifw-admin.php:2359
+msgid "Sign in at build.nvidia.com and generate an nvapi-... key."
+msgstr "وارد build.nvidia.com شوید و یک کلید nvapi-... تولید کنید."
+
+#: includes/class-tsbifw-admin.php:2360
+msgid "Select \"NVIDIA NIM\" in General Settings and paste your key."
+msgstr "در تنظیمات عمومی «NVIDIA NIM» را انتخاب کرده و کلید خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2361
+msgid ""
+"Recommended: \"nvidia/llama-nemotron-embed-vl-1b-v2\" or \"nvidia/nvclip"
+"\" (Strategy 1) or \"meta/llama-3.2-11b-vision-instruct\" (Strategy 2)."
+msgstr ""
+"پیشنهادی: \"nvidia/llama-nemotron-embed-vl-1b-v2\" یا \"nvidia/nvclip"
+"\" (استراتژی ۱) یا \"meta/llama-3.2-11b-vision-instruct\" (استراتژی ۲)."
+
+#: includes/class-tsbifw-admin.php:2370
+msgid "Sign in at console.mistral.ai and create an API key."
+msgstr "وارد console.mistral.ai شوید و یک کلید API بسازید."
+
+#: includes/class-tsbifw-admin.php:2371
+msgid "Select \"Mistral AI\" and paste your API key."
+msgstr "گزینه «Mistral AI» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2372
+msgid ""
+"Recommended: \"pixtral-12b-2409\" (Strategy 2) or \"mistral-embed\" + "
+"\"pixtral-12b-2409\" (Strategy 1 2-step)."
+msgstr ""
+"پیشنهادی: \"pixtral-12b-2409\" (استراتژی ۲) یا \"mistral-embed\" + "
+"\"pixtral-12b-2409\" (استراتژی ۱ دو مرحله‌ای)."
+
+#: includes/class-tsbifw-admin.php:2381
+msgid "Create an account at together.ai and copy your API key."
+msgstr "در together.ai حساب کاربری بسازید و کلید API خود را کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2382
+msgid "Select \"Together AI\" and paste your key into the API Key field."
+msgstr ""
+"گزینه «Together AI» را انتخاب کرده و کلید خود را در فیلد کلید API وارد نمایید."
+
+#: includes/class-tsbifw-admin.php:2383
+msgid ""
+"Recommended: \"meta-llama/Llama-3.2-11B-Vision-Instruct-Turbo\" (Strategy 2) or "
+"pair with \"BAAI/bge-base-en-v1.5\" (Strategy 1)."
+msgstr ""
+"پیشنهادی: \"meta-llama/Llama-3.2-11B-Vision-Instruct-Turbo\" (استراتژی ۲) یا "
+"همراه با \"BAAI/bge-base-en-v1.5\" (استراتژی ۱)."
+
+#: includes/class-tsbifw-admin.php:2392
+msgid "Sign in at fireworks.ai and create an API key under Account -> API Keys."
+msgstr "وارد fireworks.ai شوید و از مسیر Account -> API Keys یک کلید API بسازید."
+
+#: includes/class-tsbifw-admin.php:2393
+msgid "Select \"Fireworks AI\" and paste your key."
+msgstr "گزینه «Fireworks AI» را انتخاب کرده و کلید خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2394
+msgid ""
+"Recommended: \"accounts/fireworks/models/llama-v3p2-11b-vision-instruct"
+"\" (Strategy 2)."
+msgstr ""
+"پیشنهادی: \"accounts/fireworks/models/llama-v3p2-11b-vision-instruct\" (استراتژی "
+"۲)."
+
+#: includes/class-tsbifw-admin.php:2399
+msgid "Strategy 1 Only (Native Multimodal)"
+msgstr "فقط استراتژی ۱ (چندرسانه‌ای بومی)"
+
+#: includes/class-tsbifw-admin.php:2403
+msgid "Sign up at twelvelabs.io and copy your x-api-key from Settings."
+msgstr ""
+"در twelvelabs.io ثبت‌نام کرده و کلید x-api-key خود را از بخش Settings کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2404
+msgid ""
+"Select \"TwelveLabs (Marengo)\" with Strategy 1 (Multimodal Vector Embeddings)."
+msgstr ""
+"گزینه «TwelveLabs (Marengo)» را با استراتژی ۱ (امبدینگ برداری چندرسانه‌ای) انتخاب "
+"کنید."
+
+#: includes/class-tsbifw-admin.php:2405
+msgid "Recommended model: \"marengo3.5\"."
+msgstr "مدل پیشنهادی: \"marengo3.5\"."
+
+#: includes/class-tsbifw-admin.php:2410 includes/class-tsbifw-admin.php:2421
+msgid "Strategy 2 Only"
+msgstr "فقط استراتژی ۲"
+
+#: includes/class-tsbifw-admin.php:2414
+msgid "Log in at console.x.ai and create an API key."
+msgstr "وارد console.x.ai شوید و یک کلید API بسازید."
+
+#: includes/class-tsbifw-admin.php:2415
+msgid ""
+"Select \"xAI (Grok)\" and set Search Strategy to Strategy 2 (Vision-to-Text)."
+msgstr ""
+"گزینه «xAI (Grok)» را انتخاب کرده و استراتژی جستجو را روی استراتژی ۲ (تبدیل "
+"تصویر به متن) قرار دهید."
+
+#: includes/class-tsbifw-admin.php:2416
+msgid "Recommended model: \"grok-2-vision-1212\" or \"grok-4.7\"."
+msgstr "مدل پیشنهادی: \"grok-2-vision-1212\" یا \"grok-4.7\"."
+
+#: includes/class-tsbifw-admin.php:2425
+msgid ""
+"Open Alibaba Cloud Model Studio (Singapore / Intl region) and create an API key."
+msgstr ""
+"وارد Alibaba Cloud Model Studio (منطقه سنگاپور / بین‌الملل) شوید و یک کلید API "
+"بسازید."
+
+#: includes/class-tsbifw-admin.php:2426
+msgid ""
+"Select \"Alibaba Cloud (Qwen DashScope)\" and set Search Strategy to Strategy 2."
+msgstr ""
+"گزینه «Alibaba Cloud (Qwen DashScope)» را انتخاب کرده و استراتژی جستجو را روی "
+"استراتژی ۲ قرار دهید."
+
+#: includes/class-tsbifw-admin.php:2427
+msgid "Recommended model: \"qwen-vl-max\" or \"qwen2.5-vl-72b-instruct\"."
+msgstr "مدل پیشنهادی: \"qwen-vl-max\" یا \"qwen2.5-vl-72b-instruct\"."
+
+#: includes/class-tsbifw-admin.php:2434
+msgid ""
+"Sign in to the Cloudflare Dashboard (Workers AI) and copy your Account ID from "
+"the overview right sidebar."
+msgstr ""
+"وارد داشبورد Cloudflare (بخش Workers AI) شوید و Account ID خود را از نوار کناری "
+"سمت راست صفحه اصلی کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2435
+msgid ""
+"Create a Workers AI API Token under My Profile -> API Tokens and enter both "
+"fields."
+msgstr ""
+"یک توکن API برای Workers AI در مسیر My Profile -> API Tokens بسازید و هر دو فیلد "
+"را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2436
+msgid ""
+"Set Search Strategy to Strategy 2 (Vision-to-Text) using \"@cf/meta/"
+"llama-3.2-11b-vision-instruct\"."
+msgstr ""
+"استراتژی جستجو را روی استراتژی ۲ (تبدیل تصویر به متن) با مدل \"@cf/meta/"
+"llama-3.2-11b-vision-instruct\" تنظیم کنید."
+
+#: includes/class-tsbifw-admin.php:2445
+msgid "Activate AIaaS in your ArvanCloud panel and create a machine user API key."
+msgstr ""
+"سرویس AIaaS را در پنل ابر آروان خود فعال کرده و یک کلید API کاربر ماشینی ایجاد "
+"کنید."
+
+#: includes/class-tsbifw-admin.php:2446
+msgid ""
+"Select \"ArvanCloud AI\" and paste your key (the \"apikey\" Authorization prefix "
+"is handled automatically)."
+msgstr ""
+"گزینه «ArvanCloud AI» را انتخاب کرده و کلید خود را وارد کنید (پیشوند مجوز "
+"\"apikey\" به‌صورت خودکار مدیریت می‌شود)."
+
+#: includes/class-tsbifw-admin.php:2447
+msgid ""
+"Recommended: Strategy 2 with \"gpt-4o-mini\" or Strategy 1 with \"gpt-4o-mini\" "
+"+ \"text-embedding-3-large\"."
+msgstr ""
+"پیشنهادی: استراتژی ۲ با \"gpt-4o-mini\" یا استراتژی ۱ با \"gpt-4o-mini\" + "
+"\"text-embedding-3-large\"."
+
+#: includes/class-tsbifw-admin.php:2456
+msgid ""
+"Sign in to metisai.ir and generate an API key from your developer dashboard."
+msgstr "وارد metisai.ir شوید و از داشبورد توسعه‌دهنده یک کلید API ایجاد کنید."
+
+#: includes/class-tsbifw-admin.php:2457
+msgid "Select \"MetisAI\" in General Settings and paste your API key."
+msgstr "در تنظیمات عمومی «MetisAI» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2458
+msgid ""
+"Recommended: \"gpt-4o-mini\" or \"gemini-2.5-flash\" (Strategy 2), or pair with "
+"\"text-embedding-3-small\" (Strategy 1)."
+msgstr ""
+"پیشنهادی: \"gpt-4o-mini\" یا \"gemini-2.5-flash\" (استراتژی ۲)، یا همراه با "
+"\"text-embedding-3-small\" (استراتژی ۱)."
+
+#: includes/class-tsbifw-admin.php:2467
+msgid "Create an AI service in your Liara dashboard and copy your API key."
+msgstr ""
+"در داشبورد لیارا یک سرویس هوش مصنوعی ایجاد کرده و کلید API خود را کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2468
+msgid ""
+"Select \"Liara AI\" in General Settings (uses prefixed models like \"openai/"
+"gpt-4o-mini\")."
+msgstr ""
+"در تنظیمات عمومی «Liara AI» را انتخاب کنید (از مدل‌های پیشونددار مانند \"openai/"
+"gpt-4o-mini\" استفاده می‌کند)."
+
+#: includes/class-tsbifw-admin.php:2469
+msgid ""
+"If Liara gives you a custom workspace Base URL, you can also select \"Custom "
+"OpenAI-Compatible\" and paste that URL."
+msgstr ""
+"اگر لیارا به شما آدرس Base URL اختصاصی فضای کاری بدهد، می‌توانید «Custom OpenAI-"
+"Compatible» را انتخاب کرده و آن آدرس را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2478
+msgid "Log in to heroai.ir and create a Virtual API Key."
+msgstr "وارد heroai.ir شوید و یک کلید API مجازی ایجاد کنید."
+
+#: includes/class-tsbifw-admin.php:2479
+msgid ""
+"Select \"HeroAI\" and paste your key (to use the iranapi.heroai.ir mirror, use "
+"Custom OpenAI-Compatible)."
+msgstr ""
+"گزینه «HeroAI» را انتخاب کرده و کلید خود را وارد کنید (برای استفاده از سرور "
+"iranapi.heroai.ir، از Custom OpenAI-Compatible استفاده نمایید)."
+
+#: includes/class-tsbifw-admin.php:2480 includes/class-tsbifw-admin.php:2491
+#: includes/class-tsbifw-admin.php:2502 includes/class-tsbifw-admin.php:2513
+#: includes/class-tsbifw-admin.php:2524
+msgid ""
+"Recommended: \"gpt-4o-mini\" (Strategy 2) or \"gpt-4o-mini\" + \"text-"
+"embedding-3-small\" (Strategy 1)."
+msgstr ""
+"پیشنهادی: \"gpt-4o-mini\" (استراتژی ۲) یا \"gpt-4o-mini\" + \"text-embedding-3-"
+"small\" (استراتژی ۱)."
+
+#: includes/class-tsbifw-admin.php:2489
+msgid "Sign in to talkbot.ir, activate an API plan, and copy your API key."
+msgstr "وارد talkbot.ir شوید، یک پلن API فعال کرده و کلید API خود را کپی کنید."
+
+#: includes/class-tsbifw-admin.php:2490
+msgid "Select \"TalkBot\" in General Settings and paste your API key."
+msgstr "در تنظیمات عمومی «TalkBot» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2500
+msgid "Create an API key in your cupai.ir panel."
+msgstr "در پنل cupai.ir خود یک کلید API ایجاد کنید."
+
+#: includes/class-tsbifw-admin.php:2501
+msgid "Select \"CupAI\" in General Settings and paste your API key."
+msgstr "در تنظیمات عمومی «CupAI» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2511
+msgid "Sign in at hushang.cloud and generate an API key."
+msgstr "وارد hushang.cloud شوید و یک کلید API تولید کنید."
+
+#: includes/class-tsbifw-admin.php:2512
+msgid "Select \"Hooshang\" in General Settings and paste your API key."
+msgstr "در تنظیمات عمومی «Hooshang» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2522
+msgid "Create an API key from your Hormouz dashboard."
+msgstr "از داشبورد هرمز (Hormouz) خود یک کلید API ایجاد کنید."
+
+#: includes/class-tsbifw-admin.php:2523
+msgid "Select \"Hormouz\" in General Settings and paste your API key."
+msgstr "در تنظیمات عمومی «Hormouz» را انتخاب کرده و کلید API خود را وارد کنید."
+
+#: includes/class-tsbifw-admin.php:2533
+msgid "Select \"Custom OpenAI-Compatible (Ollama / Custom)\" in General Settings."
+msgstr ""
+"در تنظیمات عمومی گزینه «Custom OpenAI-Compatible (Ollama / Custom)» را انتخاب "
+"کنید."
+
+#: includes/class-tsbifw-admin.php:2534
+msgid ""
+"Click \"Ollama (Local)\" or enter any custom OpenAI-compatible /v1 Base URL "
+"(HTTPS required remotely; HTTP allowed for localhost)."
+msgstr ""
+"روی «Ollama (محلی)» کلیک کنید یا هر آدرس Base URL /v1 سفارشی سازگار با OpenAI را "
+"وارد نمایید (برای سرور از راه دور HTTPS الزامی و برای localhost استفاده از HTTP "
+"مجاز است)."
+
+#: includes/class-tsbifw-admin.php:2535
+msgid ""
+"For local Ollama, use http://localhost:11434/v1 (API key can be left blank) and "
+"enter your pulled vision/embedding model names in Custom Model Overrides."
+msgstr ""
+"برای Ollama محلی از http://localhost:11434/v1 استفاده کنید (کلید API می‌تواند "
+"خالی بماند) و نام مدل‌های دانلودشده بینایی/امبدینگ را در بخش «بازنویسی دستی "
+"مدل‌ها» وارد نمایید."
+
+#: includes/class-tsbifw-admin.php:2541
+msgid "AI Provider Setup Guide"
+msgstr "راهنمای راه‌اندازی ارائه‌دهندگان هوش مصنوعی"
+
+#: includes/class-tsbifw-admin.php:2543
+msgid ""
+"Follow the setup instructions below for your chosen AI provider, then save your "
+"credentials under General Settings and index your products in the Product "
+"Indexer tab."
+msgstr ""
+"مراحل زیر را برای ارائه‌دهنده هوش مصنوعی انتخابی خود دنبال کنید، سپس اطلاعات "
+"اتصال را در تنظیمات عمومی ذخیره کرده و محصولات خود را در تب ایندکس‌گذار محصولات "
+"ایندکس نمایید."
+
+#: includes/class-tsbifw-admin.php:2547
+msgid "Model Selection Help"
+msgstr "راهنمای انتخاب مدل"
+
+#: includes/class-tsbifw-admin.php:2550
+msgid "Embeddings Model"
+msgstr "مدل امبدینگ (Embeddings)"
+
+#: includes/class-tsbifw-admin.php:2551
+msgid ""
+"Converts product images into numerical vectors (e.g. Gemini Embedding 2, Jina "
+"CLIP v2, Voyage Multimodal 3.5, Cohere Embed v4)."
+msgstr ""
+"تصاویر محصولات را به بردارهای عددی تبدیل می‌کند (مانند Gemini Embedding 2، Jina "
+"CLIP v2، Voyage Multimodal 3.5 و Cohere Embed v4)."
+
+#: includes/class-tsbifw-admin.php:2554
+msgid "Vision Model"
+msgstr "مدل بینایی (Vision)"
+
+#: includes/class-tsbifw-admin.php:2555
+msgid ""
+"Used by Strategy 2 (and Step 1 of Vision-to-Vector gateways like OpenAI/GapGPT) "
+"to generate detailed visual keywords."
+msgstr ""
+"در استراتژی ۲ (و مرحله اول درگاه‌های تصویر به بردار مانند OpenAI/GapGPT) برای "
+"تولید کلیدواژه‌های دقیق بصری استفاده می‌شود."
+
+#: includes/class-tsbifw-admin.php:2568
+msgid "ACTIVE"
+msgstr "فعال"
+
+#: includes/class-tsbifw-api.php:588
+msgid "Image file path not found or does not exist on disk."
+msgstr "مسیر فایل تصویر یافت نشد یا روی دیسک وجود ندارد."
+
+#: includes/class-tsbifw-api.php:609
+msgid "Image file is empty (0 bytes)."
+msgstr "فایل تصویر خالی است (۰ بایت)."
+
+#: includes/class-tsbifw-api.php:623
+msgid "Uploaded file not found on disk."
+msgstr "فایل آپلودشده روی دیسک یافت نشد."
+
+#: includes/class-tsbifw-api.php:628
+msgid "Uploaded file is empty (0 bytes)."
+msgstr "فایل آپلودشده خالی است (۰ بایت)."
+
+#. translators: 1: Current size in MB, 2: Max allowed size in MB.
+#: includes/class-tsbifw-api.php:640
+#, php-format
+msgid "Uploaded image is too large (%1$.2f MB). Maximum allowed size is %2$d MB."
+msgstr ""
+"تصویر آپلودشده بیش از حد بزرگ است (%1$.2f مگابایت). حداکثر حجم مجاز %2$d مگابایت "
+"است."
+
+#: includes/class-tsbifw-api.php:649
+msgid "Unable to read image dimensions or invalid image file."
+msgstr "امکان خواندن ابعاد تصویر وجود ندارد یا فایل تصویر نامعتبر است."
+
+#: includes/class-tsbifw-api.php:652
+msgid "Image dimensions exceed the allowed limit (max 6000x6000px)."
+msgstr "ابعاد تصویر از حد مجاز بیشتر است (حداکثر 6000x6000 پیکسل)."
+
+#: includes/class-tsbifw-api.php:672
+msgid "Could not create temporary file for image processing."
+msgstr "ایجاد فایل موقت برای پردازش تصویر ناموفق بود."
+
+#: includes/class-tsbifw-api.php:689
+msgid "Failed to read image content."
+msgstr "خواندن محتوای تصویر ناموفق بود."
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:712
+#, php-format
+msgid ""
+"%s does not provide an embeddings endpoint. Please switch Search Strategy to "
+"Strategy 2 (Vision-to-Text) in settings."
+msgstr ""
+"%s نقطه پایانی امبدینگ ارائه نمی‌دهد. لطفاً استراتژی جستجو را در تنظیمات به "
+"استراتژی ۲ (تبدیل تصویر به متن) تغییر دهید."
+
+#. translators: %s: Gateway label.
+#: includes/class-tsbifw-api.php:721 includes/class-tsbifw-api.php:976
+#, php-format
+msgid "%s API Key is missing. Please configure it in WooCommerce settings."
+msgstr "کلید API سرویس %s وارد نشده است. لطفاً آن را در تنظیمات ووکامرس وارد کنید."
+
+#: includes/class-tsbifw-api.php:725 includes/class-tsbifw-api.php:980
+msgid ""
+"Custom OpenAI-Compatible Base URL is missing or invalid. Please configure a "
+"valid HTTPS (or localhost) URL in settings."
+msgstr ""
+"آدرس Base URL سفارشی سازگار با OpenAI وارد نشده یا نامعتبر است. لطفاً یک آدرس "
+"معتبر HTTPS (یا localhost) در تنظیمات وارد کنید."
+
+#: includes/class-tsbifw-api.php:943
+msgid "Failed to extract embedding vector from API response."
+msgstr "استخراج بردار امبدینگ از پاسخ API ناموفق بود."
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:967
+#, php-format
+msgid ""
+"%s is an embeddings-only provider and does not support Vision-to-Text chat. "
+"Please switch Search Strategy to Strategy 1 (Vector Embeddings)."
+msgstr ""
+"%s یک ارائه‌دهنده مخصوص امبدینگ است و از چت تصویر به متن پشتیبانی نمی‌کند. لطفاً "
+"استراتژی جستجو را به استراتژی ۱ (امبدینگ برداری) تغییر دهید."
+
+#: includes/class-tsbifw-api.php:984
+msgid ""
+"Cloudflare Account ID is missing. Please configure it in WooCommerce settings."
+msgstr ""
+"شناسه حساب Cloudflare وارد نشده است. لطفاً آن را در تنظیمات ووکامرس تنظیم کنید."
+
+#: includes/class-tsbifw-api.php:1051
+msgid "Failed to extract text description from API response."
+msgstr "استخراج توضیحات متنی از پاسخ API ناموفق بود."
+
+#: includes/class-tsbifw-api.php:1071
+msgid "Unknown API error."
+msgstr "خطای ناشناخته API."
+
+#. translators: 1: Gateway, 2: API Error Code, 3: Error message.
+#: includes/class-tsbifw-api.php:1083
+#, php-format
+msgid "%1$s API Error [Code %2$s]: %3$s"
+msgstr "خطای API سرویس %1$s [کد %2$s]: %3$s"
+
+#: includes/class-tsbifw-api.php:1106
+msgid "Unknown AI provider gateway."
+msgstr "درگاه ارائه‌دهنده هوش مصنوعی ناشناخته است."
+
+#: includes/class-tsbifw-api.php:1115
+msgid ""
+"Custom OpenAI-Compatible Base URL is missing or invalid. Please enter a valid "
+"HTTPS (or localhost) URL."
+msgstr ""
+"آدرس Base URL سفارشی سازگار با OpenAI وارد نشده یا نامعتبر است. لطفاً یک آدرس "
+"معتبر HTTPS (یا localhost) وارد کنید."
+
+#: includes/class-tsbifw-api.php:1124
+msgid "Cloudflare Account ID is missing. Please enter your Account ID first."
+msgstr ""
+"شناسه حساب Cloudflare وارد نشده است. لطفاً ابتدا Account ID خود را وارد کنید."
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:1134
+#, php-format
+msgid "%s API Key is missing. Please enter an API key first."
+msgstr "کلید API سرویس %s وارد نشده است. لطفاً ابتدا یک کلید API وارد کنید."
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:1158
+#, php-format
+msgid ""
+"Could not connect to %s. Check your network, Base URL, and SSL configuration."
+msgstr ""
+"اتصال به %s برقرار نشد. وضعیت شبکه، آدرس Base URL و پیکربندی SSL را بررسی کنید."
+
+#. translators: 1: Gateway label, 2: Latency in milliseconds.
+#: includes/class-tsbifw-api.php:1176
+#, php-format
+msgid "Connected to %1$s (%2$d ms)."
+msgstr "اتصال به %1$s برقرار شد (%2$d میلی‌ثانیه)."
+
+#: includes/class-tsbifw-indexer.php:122
+msgid "Invalid product ID."
+msgstr "شناسه محصول نامعتبر است."
+
+#: includes/class-tsbifw-indexer.php:146
+msgid "Strategy 1: Image Embeddings"
+msgstr "استراتژی ۱: امبدینگ تصویر"
+
+#. translators: 1: Metadata key changed, 2: Product ID
+#: includes/class-tsbifw-indexer.php:246
+#, php-format
+msgid ""
+"Product image metadata changed (%1$s) for product ID %2$d. Queued for background "
+"indexing."
+msgstr ""
+"متادیتای تصویر محصول (%1$s) برای محصول با شناسه %2$d تغییر کرد. در صف ایندکس "
+"پس‌زمینه قرار گرفت."
+
+#. translators: 1: Metadata key deleted, 2: Product ID
+#: includes/class-tsbifw-indexer.php:288
+#, php-format
+msgid ""
+"Product image metadata deleted (%1$s) for product ID %2$d. Queued for background "
+"indexing."
+msgstr ""
+"متادیتای تصویر محصول (%1$s) برای محصول با شناسه %2$d حذف شد. در صف ایندکس "
+"پس‌زمینه قرار گرفت."
+
+#: includes/class-tsbifw-indexer.php:446
+msgid "All product embeddings and indexing metadata cleared successfully."
+msgstr "تمامی بردارهای امبدینگ و متادیتاهای ایندکس محصولات با موفقیت پاک شدند."
+
+#: includes/class-tsbifw-indexer.php:471
+msgid "Strategy 2: Vision-to-Text Description Search"
+msgstr "استراتژی ۲: جستجوی توصیفی تصویر به متن"
+
+#: includes/class-tsbifw-indexer.php:681
+msgid "Index with Searchips AI"
+msgstr "ایندکس با هوش مصنوعی Searchips"
+
+#. translators: %d: number of products processed
+#: includes/class-tsbifw-indexer.php:770
+#, php-format
+msgid "Searchips AI successfully indexed %d product."
+msgid_plural "Searchips AI successfully indexed %d products."
+msgstr[0] "هوش مصنوعی Searchips با موفقیت %d محصول را ایندکس کرد."
+msgstr[1] "هوش مصنوعی Searchips با موفقیت %d محصول را ایندکس کرد."
+
+#. translators: %d: number of products queued
+#: includes/class-tsbifw-indexer.php:774
+#, php-format
+msgid "%d additional product queued for background indexing."
+msgid_plural "%d additional products queued for background indexing."
+msgstr[0] "%d محصول دیگر در صف ایندکس‌گذاری پس‌زمینه قرار گرفت."
+msgstr[1] "%d محصول دیگر در صف ایندکس‌گذاری پس‌زمینه قرار گرفت."
+
+#: includes/class-tsbifw-search.php:165
+msgid "Laser line"
+msgstr "خط لیزری"
+
+#: includes/class-tsbifw-search.php:254 includes/class-tsbifw-search.php:717
+#: includes/class-tsbifw-search.php:754
+msgctxt "default search term for visual search"
+msgid "image-search"
+msgstr "جستجوی-تصویری"
+
+#: includes/class-tsbifw-search.php:329
+msgid "Search for:"
+msgstr "جستجو برای:"
+
+#: includes/class-tsbifw-search.php:331
+msgid "Search products&hellip;"
+msgstr "جستجوی محصولات&hellip;"
+
+#: includes/class-tsbifw-search.php:336
+msgid "Search"
+msgstr "جستجو"
+
+#: includes/class-tsbifw-search.php:396
+msgid "Forbidden: administrator access required."
+msgstr "دسترسی غیرمجاز: دسترسی مدیر کل الزامی است."
+
+#: includes/class-tsbifw-search.php:422
+msgid "Forbidden: invalid security token."
+msgstr "دسترسی غیرمجاز: توکن امنیتی نامعتبر است."
+
+#: includes/class-tsbifw-search.php:435
+msgid "Too many search requests. Please wait a minute and try again."
+msgstr ""
+"تعداد درخواست‌های جستجو بیش از حد مجاز است. لطفاً یک دقیقه صبر کرده و دوباره تلاش "
+"کنید."
+
+#: includes/class-tsbifw-search.php:454
+msgid "No image file uploaded in the request."
+msgstr "هیچ فایل تصویری در درخواست آپلود نشده است."
+
+#: includes/class-tsbifw-search.php:463
+msgid "Invalid uploaded file."
+msgstr "فایل آپلودشده نامعتبر است."
+
+#. translators: 1: Current size in MB, 2: Max allowed size in MB
+#: includes/class-tsbifw-search.php:479
+#, php-format
+msgid "Uploaded image is invalid or exceeds the maximum allowed size (%1$d MB)."
+msgstr ""
+"تصویر آپلودشده نامعتبر است یا حجم آن از حداکثر مجاز (%1$d مگابایت) بیشتر است."
+
+#: includes/class-tsbifw-search.php:499
+msgid "Unsupported image format. Please upload a valid JPEG, PNG, or WEBP image."
+msgstr ""
+"فرمت تصویر پشتیبانی نمی‌شود. لطفاً یک تصویر معتبر با فرمت JPEG، PNG یا WEBP آپلود "
+"کنید."
+
+#: includes/class-tsbifw-search.php:509
+msgid ""
+"Invalid image or image dimensions exceed the allowed limit (max 6000x6000px)."
+msgstr ""
+"تصویر نامعتبر است یا ابعاد آن از حد مجاز بیشتر است (حداکثر 6000x6000 پیکسل)."
+
+#: includes/class-tsbifw-search.php:631
+msgid "Forbidden."
+msgstr "دسترسی غیرمجاز."
+
+#: searchips-search-by-image-for-woocommerce.php:173
+msgid "Core API module is not loaded."
+msgstr "ماژول هسته API بارگذاری نشده است."
+
+#: searchips-search-by-image-for-woocommerce.php:198
+msgid ""
+"Searchips Search By Image for WooCommerce requires WooCommerce to be installed "
+"and active."
+msgstr ""
+"افزونه جستجوی تصویری Searchips برای ووکامرس نیازمند نصب و فعال بودن ووکامرس است."
+
+#. Description of the plugin/theme
+msgid ""
+"Enable customers to search WooCommerce products using images powered by 26 AI "
+"providers (OpenRouter, OpenAI, Gemini, Jina AI, Voyage AI, Cohere, Groq, AvalAI, "
+"GapGPT, NVIDIA NIM, Mistral AI, Together AI, Fireworks AI, TwelveLabs, xAI, "
+"Alibaba DashScope, Cloudflare Workers AI, ArvanCloud AI, MetisAI, Liara AI, "
+"HeroAI, TalkBot, CupAI, Hooshang, Hormouz, and Custom Ollama/OpenAI-Compatible "
+"endpoints)."
+msgstr ""
+"به مشتریان امکان می‌دهد با استفاده از تصویر و با قدرت ۲۶ ارائه‌دهنده هوش مصنوعی "
+"(OpenRouter، OpenAI، Gemini، Jina AI، Voyage AI، Cohere، Groq، AvalAI، GapGPT، "
+"NVIDIA NIM، Mistral AI، Together AI، Fireworks AI، TwelveLabs، xAI، Alibaba "
+"DashScope، Cloudflare Workers AI، ArvanCloud AI، MetisAI، Liara AI، HeroAI، "
+"TalkBot، CupAI، Hooshang، Hormouz و نقاط پایانی سفارشی Ollama/سازگار با OpenAI) "
+"محصولات ووکامرس را جستجو کنند."
+
+#. Author of the plugin/theme
+msgid "micromax"
+msgstr "micromax"

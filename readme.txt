@@ -10,7 +10,7 @@ Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Enable customers to search WooCommerce products using images powered by 26 AI providers (OpenRouter, OpenAI, Gemini, Jina AI, Voyage AI, Cohere, Groq, AvalAI, GapGPT, NVIDIA NIM, Mistral AI, Together AI, Fireworks AI, TwelveLabs, xAI, Alibaba DashScope, Cloudflare Workers AI, ArvanCloud AI, MetisAI, Liara AI, HeroAI, TalkBot, CupAI, Hooshang, Hormouz, and Custom Ollama/OpenAI-Compatible endpoints).
+Visual product search for WooCommerce powered by 26 AI providers including OpenRouter, OpenAI, Gemini, NVIDIA, AvalAI, ArvanCloud, and Ollama.
 
 == Description ==
 
@@ -85,6 +85,7 @@ This plugin bundles and relies on the following third-party software:
 * **Background Cron & Auto-Index on Save**: Automatically index new or updated products on save or via WordPress Cron (`Every 5 Minutes`, `Every 15 Minutes`, `Hourly`, `Twice Daily`, or `Daily`).
 * **Search Result Query Caching**: Configurable transient query caching (`5 Minutes` or `10 Minutes`).
 * **Dedicated System Logs Tab**: View recorded events, copy diagnostic logs, clear history, and configure log retention.
+* **Multilingual Support**: Ready for translation (`languages/` `.pot`, `.po`, and `.mo` catalogs included) with built-in support for English (`en_US`), Persian / Farsi (`fa_IR`), French (`fr_FR`), and Simplified Chinese (`zh_CN`).
 * **High-Performance Architecture**: Bulk pre-primed post caches (`_prime_post_caches`), cursor-based streaming, and SSRF-hardened URL validation.
 
 = Looking for Enterprise Features? Upgrade to Pro =
@@ -134,9 +135,13 @@ No, the indexer automatically detects and skips empty, missing, or corrupt image
 = How do I control the number of search results displayed? =
 Search results inherit your site's WordPress Reading Settings ("Blog pages show at most X posts" under Settings -> Reading), ensuring consistent archive page pagination.
 
+= What languages are supported? =
+The plugin ships with English (`en_US` default) plus complete translations in Persian / Farsi (`fa_IR`), French (`fr_FR`), and Simplified Chinese (`zh_CN`), along with a `.pot` template for additional locales.
+
 == Changelog ==
 
 = 2.0.0 =
+* Added complete Persian / Farsi (`fa_IR`), French (`fr_FR`), and Simplified Chinese (`zh_CN`) translation files (`.po` and compiled `.mo`) under `languages/`.
 * Expanded AI gateway support to 26 providers: OpenRouter, OpenAI Direct, Google Gemini Direct, Jina AI, Voyage AI, Cohere, Groq, AvalAI, GapGPT, NVIDIA NIM, Mistral AI, Together AI, Fireworks AI, TwelveLabs, xAI (Grok), Alibaba Cloud (Qwen DashScope), Cloudflare Workers AI, ArvanCloud AI, MetisAI, Liara AI, HeroAI, TalkBot, CupAI, Hooshang, Hormouz, and Custom OpenAI-Compatible (Ollama / Custom).
 * Brought Direct OpenAI, Google Gemini Direct, Strategy 2 (Vision-to-Text Description Search), and 2-step Vision-to-Vector embeddings into the Free edition.
 * Fixed Gemini Direct and AvalAI multimodal image embeddings via native `v1beta/models/{model}:embedContent` with context-aware `taskType` (`RETRIEVAL_DOCUMENT` / `RETRIEVAL_QUERY`), plus native `nvidia_nim`, TwelveLabs `v1.3/embed-v2`, ArvanCloud `apikey` header, and Cloudflare Account ID support.

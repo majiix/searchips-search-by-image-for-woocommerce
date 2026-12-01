@@ -1,0 +1,1980 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Searchips Search By Image for WooCommerce\n"
+"POT-Creation-Date: 2026-11-17 13:28+0330\n"
+"PO-Revision-Date: 2026-11-17 13:28+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: searchips-search-by-image-for-woocommerce.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: includes/class-tsbifw-admin.php:130 includes/class-tsbifw-search.php:187
+msgid "Searching..."
+msgstr "正在搜索..."
+
+#: includes/class-tsbifw-admin.php:131
+msgid "No matching products found."
+msgstr "未找到匹配的商品。"
+
+#: includes/class-tsbifw-admin.php:132 includes/class-tsbifw-search.php:188
+#: includes/class-tsbifw-search.php:560 includes/class-tsbifw-search.php:619
+#: includes/class-tsbifw-search.php:1013
+msgid "Search failed. Please try again."
+msgstr "搜索失败，请重试。"
+
+#: includes/class-tsbifw-admin.php:133
+msgid "View Product"
+msgstr "查看商品"
+
+#: includes/class-tsbifw-admin.php:134
+msgid "Add to Cart"
+msgstr "加入购物车"
+
+#: includes/class-tsbifw-admin.php:135
+msgid "Match:"
+msgstr "匹配度："
+
+#: includes/class-tsbifw-admin.php:136 includes/class-tsbifw-admin.php:817
+msgid "View in Store Archive"
+msgstr "在商店列表页查看"
+
+#: includes/class-tsbifw-admin.php:137
+msgid "Hidden from Catalog"
+msgstr "已在目录中隐藏"
+
+#. translators: %d: Max upload size in MB
+#: includes/class-tsbifw-admin.php:139 includes/class-tsbifw-search.php:186
+#, php-format
+msgid "Drag and drop an image here or click to browse (Max size: %dMB)"
+msgstr "将图片拖放到此处或点击选择（最大限制：%dMB）"
+
+#: includes/class-tsbifw-admin.php:140
+msgid ""
+"Attention: You have changed the Search Strategy. You should Clear / Reset "
+"the index and perform a complete re-indexing for matches to work correctly."
+msgstr ""
+"注意：您已更改搜索策略。请点击“清除/重置索引”并执行完整重新索引，以确保匹配结"
+"果准确。"
+
+#: includes/class-tsbifw-admin.php:141 includes/class-tsbifw-admin.php:807
+#: includes/class-tsbifw-search.php:189
+msgid "Start Search"
+msgstr "开始搜索"
+
+#. translators: %d: Max upload size in MB
+#: includes/class-tsbifw-admin.php:143 includes/class-tsbifw-search.php:192
+#, php-format
+msgid "Selected file is too large. Maximum allowed size is %dMB."
+msgstr "所选文件过大，允许的最大大小为 %dMB。"
+
+#: includes/class-tsbifw-admin.php:144
+msgid "Testing..."
+msgstr "正在测试..."
+
+#: includes/class-tsbifw-admin.php:145 includes/class-tsbifw-admin.php:2117
+msgid "Test Connection"
+msgstr "测试连接"
+
+#: includes/class-tsbifw-admin.php:146
+msgid "Network error occurred while testing connection."
+msgstr "测试连接时发生网络错误。"
+
+#: includes/class-tsbifw-admin.php:158 includes/class-tsbifw-admin.php:159
+#: includes/class-tsbifw-search.php:184 includes/class-tsbifw-search.php:332
+msgid "Search by Image"
+msgstr "以图搜商品"
+
+#: includes/class-tsbifw-admin.php:297
+msgid "WooCommerce Search by Image Settings"
+msgstr "WooCommerce 以图搜商品设置"
+
+#: includes/class-tsbifw-admin.php:303
+msgid "General Settings"
+msgstr "常规设置"
+
+#: includes/class-tsbifw-admin.php:306
+msgid "Styling"
+msgstr "外观样式"
+
+#: includes/class-tsbifw-admin.php:309
+msgid "Product Indexer"
+msgstr "商品索引器"
+
+#: includes/class-tsbifw-admin.php:312
+msgid "Test Search"
+msgstr "搜索测试"
+
+#: includes/class-tsbifw-admin.php:315
+msgid "System Logs"
+msgstr "系统日志"
+
+#: includes/class-tsbifw-admin.php:318
+msgid "Help & Setup Guide"
+msgstr "帮助与配置指南"
+
+#: includes/class-tsbifw-admin.php:341 includes/class-tsbifw-admin.php:1615
+msgid "Strategy 1: Multimodal Vector Embeddings (Recommended)"
+msgstr "策略 1：多模态向量嵌入（推荐）"
+
+#: includes/class-tsbifw-admin.php:359
+msgid "AI Provider Gateway"
+msgstr "AI 服务商网关"
+
+#: includes/class-tsbifw-admin.php:362
+msgid "Select the AI provider to power image search and indexing."
+msgstr "选择用于驱动图像搜索和商品索引的 AI 服务商。"
+
+#: includes/class-tsbifw-admin.php:369
+msgid "Search Strategy"
+msgstr "搜索策略"
+
+#: includes/class-tsbifw-admin.php:378
+msgid "Select the underlying strategy for product indexing and searching."
+msgstr "选择商品索引和视觉搜索所使用的底层策略。"
+
+#: includes/class-tsbifw-admin.php:384
+msgid "Images to Index"
+msgstr "待索引图片"
+
+#: includes/class-tsbifw-admin.php:389
+msgid "Product Featured Image"
+msgstr "商品特色图片"
+
+#: includes/class-tsbifw-admin.php:393
+msgid "Select which images will be processed and indexed by the AI models."
+msgstr "选择将由 AI 模型处理和索引的图片范围。"
+
+#: includes/class-tsbifw-admin.php:400
+msgid "Auto-Index on Save"
+msgstr "保存时自动索引"
+
+#: includes/class-tsbifw-admin.php:404
+msgid "Automatically index new products or image updates on publish/save"
+msgstr "发布或保存新商品及图片更新时自动生成索引"
+
+#: includes/class-tsbifw-admin.php:406
+msgid "Immediately generates embeddings when a product is saved or updated."
+msgstr "在商品保存或更新时立即生成向量嵌入。"
+
+#: includes/class-tsbifw-admin.php:412
+msgid "Media Library Integration"
+msgstr "媒体库集成"
+
+#: includes/class-tsbifw-admin.php:416
+msgid "Display Indexed Status column and filters in Media Library"
+msgstr "在媒体库中显示“索引状态”列和筛选器"
+
+#: includes/class-tsbifw-admin.php:418
+msgid ""
+"Shows an \"Indexed Status\" badge and filter dropdown in the WordPress Media "
+"Library list view. Disable to reduce database queries on stores with massive "
+"media collections."
+msgstr ""
+"在 WordPress 媒体库列表视图中显示“索引状态”徽章与筛选下拉框。如果站点媒体库文"
+"件数量庞大，可关闭此项以减少数据库查询。"
+
+#: includes/class-tsbifw-admin.php:423
+msgid "Embeddings Model ID"
+msgstr "向量模型 ID（Embeddings）"
+
+#: includes/class-tsbifw-admin.php:428
+msgid "Select the embedding model ID for your chosen gateway."
+msgstr "为所选网关指定向量嵌入模型 ID。"
+
+#: includes/class-tsbifw-admin.php:433
+msgid "Vision Model ID"
+msgstr "视觉模型 ID（Vision）"
+
+#: includes/class-tsbifw-admin.php:438
+msgid "Select the vision model ID for your chosen gateway."
+msgstr "为所选网关指定视觉理解模型 ID。"
+
+#: includes/class-tsbifw-admin.php:443
+msgid "Sync Descriptions to Product Tags?"
+msgstr "是否同步描述到商品标签？"
+
+#: includes/class-tsbifw-admin.php:446
+msgid "No (Store in Custom Postmeta Only)"
+msgstr "否（仅保存在自定义商品元数据中）"
+
+#: includes/class-tsbifw-admin.php:447
+msgid "Yes (Append to WooCommerce Product Tags)"
+msgstr "是（追加到 WooCommerce 商品标签）"
+
+#: includes/class-tsbifw-admin.php:449
+msgid ""
+"If enabled, descriptors are attached to standard product tags, allowing "
+"seamless standard theme/search filtering."
+msgstr ""
+"启用后，视觉描述词将附加为标准商品标签，便于配合主题自带筛选与搜索使用。"
+
+#: includes/class-tsbifw-admin.php:454
+msgid "Exclude Products Below Match Percentage"
+msgstr "排除低于指定匹配度的商品"
+
+#: includes/class-tsbifw-admin.php:457
+msgid ""
+"Exclude products from search results if their similarity match falls below "
+"this percentage. Recommended: 35% - 50%."
+msgstr ""
+"相似度百分比低于此阈值的商品将不会显示在搜索结果中。建议值：35% - 50%。"
+
+#: includes/class-tsbifw-admin.php:463
+msgid "Maximum Upload Size (MB)"
+msgstr "最大上传文件大小（MB）"
+
+#: includes/class-tsbifw-admin.php:466
+msgid ""
+"Set the maximum file size for uploaded images in the frontend search overlay "
+"to prevent server memory exhaustion. Default: 2MB."
+msgstr ""
+"限制前台搜索弹窗中允许上传的图片文件大小，以防止服务器内存耗尽。默认：2MB。"
+
+#: includes/class-tsbifw-admin.php:471
+msgid "Search Cache Expiry"
+msgstr "搜索缓存有效期"
+
+#: includes/class-tsbifw-admin.php:480
+msgid "5 Minutes"
+msgstr "5 分钟"
+
+#: includes/class-tsbifw-admin.php:481
+msgid "10 Minutes"
+msgstr "10 分钟"
+
+#: includes/class-tsbifw-admin.php:484
+msgid ""
+"Choose how long the visual search queries and matching product IDs are "
+"stored temporarily on the server."
+msgstr "选择以图搜索查询及匹配商品 ID 在服务器上的临时缓存时长。"
+
+#: includes/class-tsbifw-admin.php:490
+msgid "Auto-Inject Camera Icon?"
+msgstr "自动注入相机图标？"
+
+#: includes/class-tsbifw-admin.php:493
+msgid "Yes (Inject into theme search forms automatically)"
+msgstr "是（自动注入主题搜索框）"
+
+#: includes/class-tsbifw-admin.php:494
+msgid "No (Render using [tsbifw_search_bar] shortcode manually)"
+msgstr "否（使用 [tsbifw_search_bar] 简码手动输出）"
+
+#: includes/class-tsbifw-admin.php:496
+msgid ""
+"Attempts to locate WooCommerce product search forms and insert a camera "
+"upload icon."
+msgstr "自动查找 WooCommerce 商品搜索表单并插入相机上传图标。"
+
+#: includes/class-tsbifw-admin.php:501
+msgid "Enable Background Cron Indexing?"
+msgstr "启用后台定时任务（Cron）索引？"
+
+#: includes/class-tsbifw-admin.php:504
+msgid ""
+"Automatically index new products and handle failed items in the background "
+"via WordPress Cron, without keeping the settings page open."
+msgstr ""
+"通过 WordPress Cron 在后台自动索引新商品并重试失败项，无需一直保持设置页面打"
+"开。"
+
+#: includes/class-tsbifw-admin.php:509
+msgid "Cron Run Interval"
+msgstr "定时任务执行间隔"
+
+#: includes/class-tsbifw-admin.php:520 includes/class-tsbifw-indexer.php:407
+msgid "Every 5 Minutes"
+msgstr "每 5 分钟"
+
+#: includes/class-tsbifw-admin.php:521 includes/class-tsbifw-indexer.php:411
+msgid "Every 15 Minutes"
+msgstr "每 15 分钟"
+
+#: includes/class-tsbifw-admin.php:522
+msgid "Hourly"
+msgstr "每小时"
+
+#: includes/class-tsbifw-admin.php:523
+msgid "Twice Daily"
+msgstr "每天两次"
+
+#: includes/class-tsbifw-admin.php:524
+msgid "Daily"
+msgstr "每天一次"
+
+#: includes/class-tsbifw-admin.php:527
+msgid ""
+"Choose how frequently the background cron task should execute product "
+"indexing runs."
+msgstr "选择后台定时任务执行商品索引的频率。"
+
+#: includes/class-tsbifw-admin.php:533
+msgid "Cron Batch Size"
+msgstr "定时任务每批处理数量"
+
+#: includes/class-tsbifw-admin.php:537
+msgid ""
+"Number of products to process in each background interval. Keep appropriate "
+"for your server resources."
+msgstr "每次后台任务运行所处理的商品数量，请根据服务器性能合理设置。"
+
+#: includes/class-tsbifw-admin.php:544
+msgid "Danger Zone"
+msgstr "危险操作区"
+
+#: includes/class-tsbifw-admin.php:548
+msgid "Delete all plugin data on uninstall"
+msgstr "卸载时删除全部插件数据"
+
+#: includes/class-tsbifw-admin.php:549
+msgid ""
+"If checked, all product vectors, search logs, and settings will be "
+"permanently deleted from the database when you delete this plugin."
+msgstr ""
+"勾选后，删除此插件时将从数据库中永久清除所有商品向量、搜索日志及配置项。"
+
+#: includes/class-tsbifw-admin.php:571
+msgid "Camera Icon Left Position"
+msgstr "相机图标左侧偏移"
+
+#: includes/class-tsbifw-admin.php:574
+msgid "CSS left position offset for the camera icon (e.g. 14px or auto)."
+msgstr "相机图标的 CSS left 定位值（例如 14px 或 auto）。"
+
+#: includes/class-tsbifw-admin.php:579
+msgid "Camera Icon Right Position"
+msgstr "相机图标右侧偏移"
+
+#: includes/class-tsbifw-admin.php:582
+msgid "CSS right position offset for the camera icon (e.g. 14px or auto)."
+msgstr "相机图标的 CSS right 定位值（例如 14px 或 auto）。"
+
+#: includes/class-tsbifw-admin.php:587
+msgid "Camera Icon Size"
+msgstr "相机图标尺寸"
+
+#: includes/class-tsbifw-admin.php:590
+msgid ""
+"CSS size (width and height) for the camera icon (e.g. 20px, 24px, etc.)."
+msgstr "相机图标的 CSS 宽高尺寸（例如 20px、24px 等）。"
+
+#: includes/class-tsbifw-admin.php:595
+msgid "Camera Icon Background Color"
+msgstr "相机图标背景色"
+
+#: includes/class-tsbifw-admin.php:598
+msgid ""
+"CSS background color value for the camera icon (e.g. transparent, #ffffff, "
+"or rgba(255,255,255,0.8))."
+msgstr ""
+"相机图标的 CSS 背景色值（例如 transparent、#ffffff 或 "
+"rgba(255,255,255,0.8)）。"
+
+#: includes/class-tsbifw-admin.php:605
+msgid "Search Loading & Scanning Animation"
+msgstr "搜索加载与扫描动画"
+
+#: includes/class-tsbifw-admin.php:607
+msgid ""
+"Choose the visual scanning animation displayed to shoppers while visual AI "
+"analyzes an uploaded photo. Click any effect card below to preview the live "
+"animation."
+msgstr ""
+"选择在 AI 分析上传照片期间向顾客展示的扫描动画效果。点击下方任意卡片即可实时"
+"预览。"
+
+#: includes/class-tsbifw-admin.php:619
+msgid "Laser Sweep"
+msgstr "激光扫描"
+
+#: includes/class-tsbifw-admin.php:621
+msgid ""
+"Classic glowing neon laser line sweeping continuously up and down across the "
+"preview."
+msgstr "经典发光霓虹激光线在预览图上持续上下扫描。"
+
+#: includes/class-tsbifw-admin.php:629
+msgid "Scanner Glow Accent Color"
+msgstr "扫描光效主题色"
+
+#: includes/class-tsbifw-admin.php:633
+msgid ""
+"Custom accent color for lasers, reticles, radar sweeps, and glowing pulses "
+"(default: #6366f1)."
+msgstr "自定义激光线、准星、雷达波及发光脉冲的高亮颜色（默认：#6366f1）。"
+
+#: includes/class-tsbifw-admin.php:643
+msgid "Live Scanner Preview"
+msgstr "实时扫描预览"
+
+#: includes/class-tsbifw-admin.php:644
+msgid "Pause or play animation"
+msgstr "暂停或播放动画"
+
+#: includes/class-tsbifw-admin.php:644
+msgid "Pause"
+msgstr "暂停"
+
+#: includes/class-tsbifw-admin.php:663
+msgid "Scanning visual features..."
+msgstr "正在扫描视觉特征..."
+
+#: includes/class-tsbifw-admin.php:678
+msgid "Product Indexer Status"
+msgstr "商品索引器状态"
+
+#. translators: %s: Active AI gateway label.
+#: includes/class-tsbifw-admin.php:682
+#, php-format
+msgid ""
+"To enable image search, all WooCommerce products must have their featured "
+"images processed and indexed by %s."
+msgstr ""
+"要启用以图搜索功能，所有 WooCommerce 商品的特色图片都需要先由 %s 处理并建立索"
+"引。"
+
+#: includes/class-tsbifw-admin.php:689
+msgid "Total Products"
+msgstr "商品总数"
+
+#: includes/class-tsbifw-admin.php:693
+msgid "Successfully Indexed"
+msgstr "已成功索引"
+
+#: includes/class-tsbifw-admin.php:697
+msgid "Skipped (No Image)"
+msgstr "已跳过（无图片）"
+
+#: includes/class-tsbifw-admin.php:701
+msgid "Errors / Failed"
+msgstr "错误 / 失败"
+
+#: includes/class-tsbifw-admin.php:710
+msgid "processed"
+msgstr "已处理"
+
+#: includes/class-tsbifw-admin.php:717
+msgid "Start / Resume Indexing"
+msgstr "开始 / 继续索引"
+
+#: includes/class-tsbifw-admin.php:720
+msgid "Pause Indexing"
+msgstr "暂停索引"
+
+#: includes/class-tsbifw-admin.php:723
+msgid "Stop Indexing"
+msgstr "停止索引"
+
+#: includes/class-tsbifw-admin.php:726
+msgid "Clear / Reset Index"
+msgstr "清除 / 重置索引"
+
+#. translators: %s: Active AI gateway label.
+#: includes/class-tsbifw-admin.php:733
+#, php-format
+msgid ""
+"Please configure your %s credentials on the General Settings tab before "
+"running the indexer."
+msgstr "运行索引器前，请先在“常规设置”选项卡中配置您的 %s 凭据。"
+
+#: includes/class-tsbifw-admin.php:742
+msgid "Indexing Output Logs"
+msgstr "索引输出日志"
+
+#: includes/class-tsbifw-admin.php:743 includes/class-tsbifw-admin.php:866
+msgid "Copy Logs"
+msgstr "复制日志"
+
+#: includes/class-tsbifw-admin.php:750
+msgid "Test Image Search similarity"
+msgstr "测试图像搜索相似度"
+
+#: includes/class-tsbifw-admin.php:751
+msgid ""
+"Upload an image below to test search matching. The search will output "
+"matching WooCommerce products with their similarity scores."
+msgstr ""
+"在下方上传图片即可测试搜索匹配效果，结果将显示匹配的 WooCommerce 商品及其相似"
+"度得分。"
+
+#. translators: %s: Active AI gateway label.
+#: includes/class-tsbifw-admin.php:759
+#, php-format
+msgid ""
+"Please configure your %s credentials on the General Settings tab before "
+"using the test search."
+msgstr "使用搜索测试前，请先在“常规设置”选项卡中配置您的 %s 凭据。"
+
+#: includes/class-tsbifw-admin.php:766
+msgid "Include hidden catalog products (diagnostic)"
+msgstr "包含目录中隐藏的商品（诊断模式）"
+
+#: includes/class-tsbifw-admin.php:776
+msgid "Drag and drop an image here or click to browse"
+msgstr "将图片拖放到此处或点击选择"
+
+#: includes/class-tsbifw-admin.php:808 includes/class-tsbifw-search.php:190
+msgid "Select Another"
+msgstr "重新选择"
+
+#: includes/class-tsbifw-admin.php:833
+msgid "Enable Logging?"
+msgstr "启用日志记录？"
+
+#: includes/class-tsbifw-admin.php:836
+msgid ""
+"If enabled, settings updates, API calls, requests, and search queries will "
+"be saved to the database."
+msgstr "启用后，设置更改、API 调用、请求及搜索查询将被保存至数据库。"
+
+#: includes/class-tsbifw-admin.php:841
+msgid "Log Retention Period"
+msgstr "日志保留时长"
+
+#: includes/class-tsbifw-admin.php:845
+msgid "1 Day"
+msgstr "1 天"
+
+#: includes/class-tsbifw-admin.php:846
+msgid "3 Days"
+msgstr "3 天"
+
+#: includes/class-tsbifw-admin.php:847
+msgid "7 Days"
+msgstr "7 天"
+
+#: includes/class-tsbifw-admin.php:848
+msgid "14 Days"
+msgstr "14 天"
+
+#: includes/class-tsbifw-admin.php:849
+msgid "30 Days"
+msgstr "30 天"
+
+#: includes/class-tsbifw-admin.php:850
+msgid "Indefinitely (Keep all logs)"
+msgstr "永久保留（不自动清理）"
+
+#: includes/class-tsbifw-admin.php:853
+msgid ""
+"Choose how long logs should be kept in the database before being "
+"automatically cleared."
+msgstr "选择日志在数据库中自动清理前的保留天数。"
+
+#: includes/class-tsbifw-admin.php:858
+msgid "Save Log Settings"
+msgstr "保存日志设置"
+
+#: includes/class-tsbifw-admin.php:864
+msgid "Recorded Logs"
+msgstr "已记录日志"
+
+#: includes/class-tsbifw-admin.php:867
+msgid "Clear Logs"
+msgstr "清空日志"
+
+#: includes/class-tsbifw-admin.php:875
+msgid "No logs recorded yet."
+msgstr "暂无日志记录。"
+
+#: includes/class-tsbifw-admin.php:883
+msgid "Timestamp"
+msgstr "时间戳"
+
+#: includes/class-tsbifw-admin.php:884
+msgid "Message"
+msgstr "消息"
+
+#: includes/class-tsbifw-admin.php:885
+msgid "Context / Metadata"
+msgstr "上下文 / 元数据"
+
+#: includes/class-tsbifw-admin.php:920
+msgid "Shortcode Usage"
+msgstr "简码使用说明"
+
+#: includes/class-tsbifw-admin.php:923
+msgid ""
+"To display the image search bar anywhere on your store front-end (e.g. "
+"pages, posts, or widgets), insert the following shortcode:"
+msgstr ""
+"要在商店前台任意位置（如页面、文章或小工具）显示图像搜索栏，请插入以下简码："
+
+#: includes/class-tsbifw-admin.php:925
+msgid ""
+"This shortcode outputs a complete, responsive product search form equipped "
+"with the camera upload icon."
+msgstr "此简码将输出带有相机上传图标的完整响应式商品搜索表单。"
+
+#: includes/class-tsbifw-admin.php:932
+msgid "Similarity Options Guide"
+msgstr "相似度选项指南"
+
+#: includes/class-tsbifw-admin.php:935
+msgid "Match Percentage Threshold"
+msgstr "匹配百分比阈值"
+
+#: includes/class-tsbifw-admin.php:936
+msgid "This controls the strictness of the similarity matching algorithm:"
+msgstr "用于控制视觉相似度匹配算法的严格程度："
+
+#: includes/class-tsbifw-admin.php:938
+msgid "Higher (e.g., 55% - 70%)"
+msgstr "较高（例如 55% - 70%）"
+
+#: includes/class-tsbifw-admin.php:938
+msgid ""
+"Very strict matches. Only shows products that look almost identical to the "
+"query image."
+msgstr "非常严格的匹配，仅显示与查询图片外观几乎一致的商品。"
+
+#: includes/class-tsbifw-admin.php:939
+msgid "Lower (e.g., 30% - 40%)"
+msgstr "较低（例如 30% - 40%）"
+
+#: includes/class-tsbifw-admin.php:939
+msgid ""
+"Loose matching. Returns products with similar color schemes, shapes, or "
+"silhouettes."
+msgstr "较为宽松的匹配，可返回配色、造型或轮廓相似的商品。"
+
+#: includes/class-tsbifw-admin.php:946
+msgid "Search Strategies"
+msgstr "搜索策略说明"
+
+#: includes/class-tsbifw-admin.php:949
+msgid "Strategy 1: Vector Embeddings"
+msgstr "策略 1：向量嵌入"
+
+#: includes/class-tsbifw-admin.php:950
+msgid ""
+"Encodes products and uploaded search photos into numerical vectors, "
+"calculating similarity using normalized dot-product algebra. Fast, accurate, "
+"and recommended."
+msgstr ""
+"将商品图片和上传的查询照片编码为数值向量，通过归一化点积计算相似度。速度快、"
+"准确度高，推荐使用。"
+
+#: includes/class-tsbifw-admin.php:951
+msgid "Strategy 2: Vision-to-Text"
+msgstr "策略 2：视觉转文本"
+
+#: includes/class-tsbifw-admin.php:952
+msgid ""
+"Generates textual descriptions of images on-the-fly and matches keywords "
+"using Jaccard similarity. Ideal for Vision-only providers like Groq or "
+"OpenAI."
+msgstr ""
+"实时生成图像文本描述并使用 Jaccard 相似度匹配关键词，适合 Groq 或 OpenAI 等视"
+"觉模型服务商。"
+
+#: includes/class-tsbifw-admin.php:1028 includes/class-tsbifw-admin.php:1125
+#: includes/class-tsbifw-admin.php:1149 includes/class-tsbifw-admin.php:1192
+#: includes/class-tsbifw-admin.php:1301
+msgid "Unauthorized access."
+msgstr "无权访问。"
+
+#: includes/class-tsbifw-admin.php:1062
+msgid "All products indexed successfully."
+msgstr "所有商品已成功建立索引。"
+
+#. translators: 1: Product title, 2: Error message
+#: includes/class-tsbifw-admin.php:1082
+#, php-format
+msgid "Failed to index \"%1$s\": %2$s"
+msgstr "索引“%1$s”失败：%2$s"
+
+#. translators: %s: Product title
+#: includes/class-tsbifw-admin.php:1091
+#, php-format
+msgid "Skipped \"%s\" (No featured image found)"
+msgstr "已跳过“%s”（未找到特色图片）"
+
+#. translators: %s: Product title
+#: includes/class-tsbifw-admin.php:1097
+#, php-format
+msgid "Successfully indexed \"%s\""
+msgstr "已成功索引“%s”"
+
+#: includes/class-tsbifw-admin.php:1137
+msgid "All indexed metadata has been successfully cleared."
+msgstr "所有已索引元数据已成功清除。"
+
+#. translators: 1: Old schedule interval, 2: New schedule interval
+#: includes/class-tsbifw-admin.php:1227
+#, php-format
+msgid "Rescheduled background indexing cron event from %1$s to %2$s."
+msgstr "已将后台索引定时任务周期从 %1$s 调整为 %2$s。"
+
+#. translators: %s is the cron run interval display name.
+#: includes/class-tsbifw-admin.php:1233
+#, php-format
+msgid "Scheduled %s background indexing cron event."
+msgstr "已安排 %s 后台索引定时任务。"
+
+#. translators: %s is the option name key.
+#: includes/class-tsbifw-admin.php:1260
+#, php-format
+msgid "Setting updated: %s changed."
+msgstr "设置已更新：%s 已更改。"
+
+#. translators: %s is the option name key.
+#: includes/class-tsbifw-admin.php:1284
+#, php-format
+msgid "Setting added: %s set."
+msgstr "设置已添加：%s 已配置。"
+
+#: includes/class-tsbifw-admin.php:1308
+msgid "All system logs have been successfully cleared."
+msgstr "所有系统日志已成功清空。"
+
+#: includes/class-tsbifw-admin.php:1320
+msgid "Indexed Status"
+msgstr "索引状态"
+
+#: includes/class-tsbifw-admin.php:1341 includes/class-tsbifw-admin.php:1359
+msgid "Indexed"
+msgstr "已索引"
+
+#: includes/class-tsbifw-admin.php:1343 includes/class-tsbifw-admin.php:1360
+msgid "Not Indexed"
+msgstr "未索引"
+
+#: includes/class-tsbifw-admin.php:1358
+msgid "All Indexed Statuses"
+msgstr "全部索引状态"
+
+#. translators: 1: Old strategy, 2: New strategy
+#: includes/class-tsbifw-admin.php:1423
+#, php-format
+msgid ""
+"Search strategy changed from %1$s to %2$s. Scheduled background cron job to "
+"clear all existing index data."
+msgstr ""
+"搜索策略已从 %1$s 更改为 %2$s。已安排后台定时任务清除全部现有索引数据。"
+
+#: includes/class-tsbifw-admin.php:1584
+msgid ""
+"AI Provider changed: Your existing product image index was created with "
+"another provider and will not match queries accurately. Go to the Product "
+"Indexer tab, click \"Clear / Reset Index\", and re-index your products."
+msgstr ""
+"AI 服务商已更改：当前商品图片索引由其他服务商生成，将无法准确匹配新查询。请前"
+"往“商品索引器”选项卡点击“清除 / 重置索引”，然后重新索引商品。"
+
+#: includes/class-tsbifw-admin.php:1585
+msgid ""
+"Custom Endpoint URL changed: Your existing product image index was generated "
+"against a different endpoint. Go to the Product Indexer tab, click \"Clear / "
+"Reset Index\", and re-index your products."
+msgstr ""
+"自定义接口 URL 已更改：当前商品图片索引基于其他接口地址生成。请前往“商品索引"
+"器”选项卡点击“清除 / 重置索引”，然后重新索引商品。"
+
+#: includes/class-tsbifw-admin.php:1586
+msgid ""
+"Embeddings Model changed: Your existing product index uses vectors from "
+"another model (mismatched vectors return 0% match or inaccurate results). "
+"Please click \"Clear / Reset Index\" and re-index your catalog."
+msgstr ""
+"向量模型已更改：现有商品索引使用其他模型的向量（不匹配的向量会导致 0% 匹配或"
+"结果不准确）。请点击“清除 / 重置索引”并重新索引商品目录。"
+
+#: includes/class-tsbifw-admin.php:1587
+msgid ""
+"Step 1 Vision Model changed: Because this provider uses a 2-step Vision-to-"
+"Vector pipeline, changing the vision model changes generated vectors. Please "
+"click \"Clear / Reset Index\" and re-index your catalog."
+msgstr ""
+"第 1 步视觉模型已更改：由于该服务商采用两步视觉转向量流程，更改视觉模型会改变"
+"生成的向量。请点击“清除 / 重置索引”并重新索引商品目录。"
+
+#: includes/class-tsbifw-admin.php:1593
+msgid "Action Required: Re-index Product Catalog"
+msgstr "需要操作：请重新索引商品目录"
+
+#: includes/class-tsbifw-admin.php:1599
+msgid "Go to Product Indexer"
+msgstr "前往商品索引器"
+
+#: includes/class-tsbifw-admin.php:1633
+msgid "OpenRouter API Key is required when OpenRouter is selected."
+msgstr "选择 OpenRouter 时必须填写 OpenRouter API 密钥。"
+
+#: includes/class-tsbifw-admin.php:1655
+msgid "Match percentage threshold must be between 0 and 100."
+msgstr "匹配百分比阈值必须介于 0 到 100 之间。"
+
+#: includes/class-tsbifw-admin.php:1700
+msgid "Cron batch size must be a positive number."
+msgstr "定时任务每批数量必须为正数。"
+
+#: includes/class-tsbifw-admin.php:1852
+msgid "Laser Line (Default)"
+msgstr "激光扫描线（默认）"
+
+#: includes/class-tsbifw-admin.php:1879
+msgid "Maximum upload size must be a positive number."
+msgstr "最大上传大小必须为正数。"
+
+#: includes/class-tsbifw-admin.php:1898 includes/class-tsbifw-search.php:984
+msgid "AI Vision Reticle"
+msgstr "AI 视觉准星"
+
+#: includes/class-tsbifw-admin.php:1899
+msgid ""
+"Military-grade target locking brackets with crosshairs and tag metadata."
+msgstr "带有十字准线和元数据标签的战术目标锁定框。"
+
+#: includes/class-tsbifw-admin.php:1903 includes/class-tsbifw-search.php:985
+msgid "Sonar Radar Sweep"
+msgstr "声呐雷达扫描"
+
+#: includes/class-tsbifw-admin.php:1904
+msgid "Circular sonar sweep with expanding concentric rings and target dots."
+msgstr "带有扩散同心圆环与目标光点的圆形声呐扫描效果。"
+
+#: includes/class-tsbifw-admin.php:1908 includes/class-tsbifw-search.php:986
+msgid "Digital Mesh Grid"
+msgstr "数字网格矩阵"
+
+#: includes/class-tsbifw-admin.php:1909
+msgid ""
+"Tron-style 3D perspective grid wireframe with streaming coordinate dots."
+msgstr "创战纪风格 3D 透视线框网格与流动坐标光点。"
+
+#: includes/class-tsbifw-admin.php:1913 includes/class-tsbifw-search.php:987
+msgid "Concentric Ripple"
+msgstr "同心水波纹"
+
+#: includes/class-tsbifw-admin.php:1914
+msgid "Smooth organic water-ripple wave pulse propagating from photo center."
+msgstr "从照片中心平滑向外扩散的有机水波纹脉冲。"
+
+#: includes/class-tsbifw-admin.php:1918 includes/class-tsbifw-search.php:988
+msgid "Luxury Hologram"
+msgstr "奢华全息棱镜"
+
+#: includes/class-tsbifw-admin.php:1919
+msgid "Iridescent chromatic prism light shimmer with diamond glint particles."
+msgstr "绚丽色散棱镜光晕搭配钻石微粒闪烁效果。"
+
+#: includes/class-tsbifw-admin.php:1985
+msgid "Visual Search Analytics:"
+msgstr "视觉搜索统计分析："
+
+#: includes/class-tsbifw-admin.php:1986
+msgid "Track image queries, click-through rate (CTR), & zero-result demand"
+msgstr "追踪以图搜索次数、点击率（CTR）及无结果需求"
+
+#: includes/class-tsbifw-admin.php:1990
+msgid "Product Gallery Images:"
+msgstr "商品相册图索引："
+
+#: includes/class-tsbifw-admin.php:1991
+msgid "Index every product gallery photo for accurate multi-angle matching"
+msgstr "索引商品相册中的每张照片，实现精确的多角度匹配"
+
+#: includes/class-tsbifw-admin.php:1995
+msgid "Variation Images Indexing:"
+msgstr "可变商品变体图片索引："
+
+#: includes/class-tsbifw-admin.php:1996
+msgid "Match exact shopper photos to specific color & style variants"
+msgstr "将买家上传的照片精准匹配到具体颜色与款式变体"
+
+#: includes/class-tsbifw-admin.php:2000
+msgid "Smart Image Hashing (MD5):"
+msgstr "智能图片哈希去重（MD5）："
+
+#: includes/class-tsbifw-admin.php:2001
+msgid "Skip unchanged product images on save to slash AI API costs"
+msgstr "保存商品时跳过未变更的图片，大幅降低 AI API 费用"
+
+#: includes/class-tsbifw-admin.php:2005
+msgid "Excluded Categories Filter:"
+msgstr "排除商品分类筛选："
+
+#: includes/class-tsbifw-admin.php:2006
+msgid "Exclude digital, service, or non-physical categories from indexing"
+msgstr "将虚拟商品、服务类或非实物分类排除在索引之外"
+
+#: includes/class-tsbifw-admin.php:2010
+msgid "Mobile Camera Instant Capture:"
+msgstr "移动端相机即时拍照："
+
+#: includes/class-tsbifw-admin.php:2011
+msgid "Let shoppers snap live product photos right from their phones"
+msgstr "允许顾客直接使用手机相机拍摄实物进行即时搜索"
+
+#: includes/class-tsbifw-admin.php:2015
+msgid "Similarity Score Boost:"
+msgstr "相似度加权排序："
+
+#: includes/class-tsbifw-admin.php:2016
+msgid "Promote featured & on-sale products higher in visual results"
+msgstr "在视觉搜索结果中优先提升精选商品与促销商品的排名"
+
+#: includes/class-tsbifw-admin.php:2020
+msgid "1-Minute Background Cron:"
+msgstr "1 分钟高频后台定时任务："
+
+#: includes/class-tsbifw-admin.php:2021
+msgid "Auto-index new & updated products every minute without delays"
+msgstr "每分钟自动索引新增和更新的商品，几乎零延迟"
+
+#: includes/class-tsbifw-admin.php:2025
+msgid "Extended Search Cache (Up to 24h):"
+msgstr "扩展搜索缓存（最高 24 小时）："
+
+#: includes/class-tsbifw-admin.php:2026
+msgid "Cache results for 30m, 1h, 2h, or 24h to speed up repeat queries"
+msgstr "支持 30 分钟、1、2 或 24 小时缓存，加速重复图片搜索"
+
+#: includes/class-tsbifw-admin.php:2045 includes/class-tsbifw-admin.php:2069
+msgid "Upgrade to Pro"
+msgstr "升级至专业版"
+
+#: includes/class-tsbifw-admin.php:2047
+msgid "PRO EDITION"
+msgstr "专业版 PRO"
+
+#: includes/class-tsbifw-admin.php:2051
+msgid ""
+"Unlock higher accuracy, lower API bills, and deeper store insights with Pro-"
+"exclusive features:"
+msgstr "解锁专业版专属功能，获得更高匹配精度、更低 API 成本与深度商店洞察："
+
+#. translators: %s: Active AI provider name.
+#: includes/class-tsbifw-admin.php:2093
+#, php-format
+msgid ""
+"When visitors use the Search by Image feature, their uploaded image or photo "
+"is sent securely to the configured AI provider (%s) to process product "
+"similarity matching."
+msgstr ""
+"当访客使用“以图搜商品”功能时，其上传的图片或照片将安全发送至已配置的 AI 服务"
+"商（%s），用于执行商品相似度匹配计算。"
+
+#: includes/class-tsbifw-admin.php:2096
+msgid ""
+"Uploaded search images are processed in transit and are not permanently "
+"retained or linked to personal account data by the search system."
+msgstr ""
+"上传的搜索图片仅在传输和计算过程中临时处理，本搜索系统不会永久保留图片，也不"
+"会将其关联至个人账户信息。"
+
+#. Plugin Name of the plugin/theme
+#: includes/class-tsbifw-admin.php:2100
+msgid "Searchips Search By Image for WooCommerce"
+msgstr "Searchips WooCommerce 以图搜商品"
+
+#: includes/class-tsbifw-admin.php:2126
+msgid "Enter your OpenRouter API key."
+msgstr "请输入您的 OpenRouter API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2127
+msgid "Enter your private OpenAI API Key."
+msgstr "请输入您的 OpenAI 私有 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2128
+msgid "Enter your Google AI Studio Gemini API Key."
+msgstr "请输入您的 Google AI Studio Gemini API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2129
+msgid "Enter your Jina AI API key (includes 10M free tokens on signup)."
+msgstr "请输入您的 Jina AI API 密钥（注册即含 1000 万免费 Token）。"
+
+#: includes/class-tsbifw-admin.php:2130
+msgid ""
+"Enter your Voyage AI API key (includes 200M free tokens for new accounts)."
+msgstr "请输入您的 Voyage AI API 密钥（新账户含 2 亿免费 Token）。"
+
+#: includes/class-tsbifw-admin.php:2131
+msgid "Enter your Cohere API key (supports multimodal Embed v4.0)."
+msgstr "请输入您的 Cohere API 密钥（支持多模态 Embed v4.0）。"
+
+#: includes/class-tsbifw-admin.php:2132
+msgid "Enter your Groq API key (fast Llama Vision inference for Strategy 2)."
+msgstr "请输入您的 Groq API 密钥（支持策略 2 的高速 Llama Vision 推理）。"
+
+#: includes/class-tsbifw-admin.php:2133
+msgid "Enter your AvalAI API key (supports Gemini Embedding 2 & Vision chat)."
+msgstr "请输入您的 AvalAI API 密钥（支持 Gemini Embedding 2 与视觉对话）。"
+
+#: includes/class-tsbifw-admin.php:2134
+msgid "Enter your GapGPT API key."
+msgstr "请输入您的 GapGPT API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2135
+msgid ""
+"Enter your NVIDIA NIM API key (starts with nvapi-). Includes free developer "
+"credits."
+msgstr "请输入您的 NVIDIA NIM API 密钥（以 nvapi- 开头），包含免费开发者额度。"
+
+#: includes/class-tsbifw-admin.php:2136
+msgid "Enter your Mistral AI (La Plateforme) API key."
+msgstr "请输入您的 Mistral AI (La Plateforme) API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2137
+msgid "Enter your Together AI API key."
+msgstr "请输入您的 Together AI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2138
+msgid "Enter your Fireworks AI API key."
+msgstr "请输入您的 Fireworks AI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2139
+msgid "Enter your TwelveLabs API key for Marengo multimodal embeddings."
+msgstr "请输入用于 Marengo 多模态向量嵌入的 TwelveLabs API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2140
+msgid "Enter your xAI API key for Grok vision chat (Strategy 2)."
+msgstr "请输入用于 Grok 视觉对话（策略 2）的 xAI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2141
+msgid "Enter your Alibaba Cloud Model Studio (DashScope) API key for Qwen-VL."
+msgstr "请输入阿里云百炼 / Model Studio (DashScope) Qwen-VL 的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2142
+msgid ""
+"Enter your Cloudflare Workers AI API token (requires Workers AI Read "
+"permission)."
+msgstr ""
+"请输入您的 Cloudflare Workers AI API 令牌（需具备 Workers AI Read 权限）。"
+
+#: includes/class-tsbifw-admin.php:2143
+msgid ""
+"Enter your ArvanCloud AIaaS API key (the \"apikey \" header prefix is added "
+"automatically)."
+msgstr ""
+"请输入您的 ArvanCloud AIaaS API 密钥（系统会自动添加 \"apikey \" 请求头前"
+"缀）。"
+
+#: includes/class-tsbifw-admin.php:2144
+msgid "Enter your MetisAI API key."
+msgstr "请输入您的 MetisAI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2145
+msgid "Enter your Liara AI API key."
+msgstr "请输入您的 Liara AI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2146
+msgid "Enter your HeroAI API key."
+msgstr "请输入您的 HeroAI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2147
+msgid "Enter your TalkBot API key."
+msgstr "请输入您的 TalkBot API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2148
+msgid "Enter your CupAI API key."
+msgstr "请输入您的 CupAI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2149
+msgid "Enter your Hooshang AI API key."
+msgstr "请输入您的 Hooshang AI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2150
+msgid "Enter your Hormouz AI API key."
+msgstr "请输入您的 Hormouz AI API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2151
+msgid ""
+"Enter the API key for your custom endpoint (leave blank or use \"ollama\" "
+"for local Ollama)."
+msgstr "请输入自定义接口的 API 密钥（本地 Ollama 可留空或填写 \"ollama\"）。"
+
+#: includes/class-tsbifw-admin.php:2162
+msgid "Cloudflare Account ID"
+msgstr "Cloudflare 账户 ID（Account ID）"
+
+#: includes/class-tsbifw-admin.php:2165
+msgid ""
+"Found on the right sidebar of your Cloudflare Dashboard overview or Workers "
+"& Pages URL."
+msgstr ""
+"可在 Cloudflare 控制台概览页右侧边栏或 Workers & Pages 页面 URL 中找到。"
+
+#: includes/class-tsbifw-admin.php:2176
+msgid "Custom Base URL"
+msgstr "自定义基础 URL（Base URL）"
+
+#: includes/class-tsbifw-admin.php:2180
+msgid "Ollama (Local)"
+msgstr "Ollama（本地）"
+
+#: includes/class-tsbifw-admin.php:2182
+msgid ""
+"OpenAI-compatible /v1 base URL (HTTPS required for remote servers; HTTP "
+"allowed for localhost)."
+msgstr ""
+"兼容 OpenAI 的 /v1 基础 URL（远程服务器必须使用 HTTPS；localhost 允许使用 "
+"HTTP）。"
+
+#: includes/class-tsbifw-admin.php:2186
+msgid "Custom Model Overrides (Optional)"
+msgstr "自定义模型覆盖（可选）"
+
+#: includes/class-tsbifw-admin.php:2188
+msgid "Embeddings model (e.g. openai/text-embedding-3-small)"
+msgstr "向量嵌入模型（例如 openai/text-embedding-3-small）"
+
+#: includes/class-tsbifw-admin.php:2189
+msgid "Vision model (e.g. openai/gpt-4o-mini or llava)"
+msgstr "视觉模型（例如 openai/gpt-4o-mini 或 llava）"
+
+#: includes/class-tsbifw-admin.php:2190
+msgid ""
+"If set, overrides the dropdown model IDs above when using a custom OpenAI-"
+"compatible provider."
+msgstr "填写后，在使用自定义 OpenAI 兼容服务商时将覆盖上方下拉框中的模型 ID。"
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-admin.php:2199
+#, php-format
+msgid "%s API Key"
+msgstr "%s API 密钥"
+
+#: includes/class-tsbifw-admin.php:2228
+msgid ""
+"This provider does not offer an embeddings endpoint. Please switch to "
+"Strategy 2 (Vision-to-Text)."
+msgstr "该服务商不提供向量嵌入接口，请切换至策略 2（视觉转文本）。"
+
+#: includes/class-tsbifw-admin.php:2229 includes/class-tsbifw-admin.php:2239
+msgid "Switch to Strategy 2"
+msgstr "切换至策略 2"
+
+#: includes/class-tsbifw-admin.php:2233
+msgid ""
+"This provider is multimodal embeddings-only and does not support Vision-to-"
+"Text chat. Please switch to Strategy 1."
+msgstr "该服务商仅提供多模态向量嵌入，不支持视觉转文本对话，请切换至策略 1。"
+
+#: includes/class-tsbifw-admin.php:2234
+msgid "Switch to Strategy 1"
+msgstr "切换至策略 1"
+
+#: includes/class-tsbifw-admin.php:2238
+msgid ""
+"Note: This gateway has no native image-embedding endpoint, so Strategy 1 "
+"runs a 2-step Vision-to-Vector pipeline (Vision model + Text Embedding "
+"model). Or switch to Strategy 2 for single-call Vision-to-Text."
+msgstr ""
+"说明：该网关没有原生图像向量接口，因此策略 1 将采用两步视觉转向量流程（视觉模"
+"型 + 文本向量模型）。您也可切换至策略 2 进行单次视觉转文本调用。"
+
+#: includes/class-tsbifw-admin.php:2248 includes/class-tsbifw-admin.php:2332
+msgid "Strategy 1 & 2"
+msgstr "策略 1 与策略 2"
+
+#: includes/class-tsbifw-admin.php:2252
+msgid "Visit openrouter.ai and sign in or create an account."
+msgstr "访问 openrouter.ai 并登录或注册账户。"
+
+#: includes/class-tsbifw-admin.php:2253
+msgid "Open Keys and click \"Create Key\", then copy the secret key."
+msgstr "打开 Keys 页面，点击“Create Key”，然后复制生成的密钥。"
+
+#: includes/class-tsbifw-admin.php:2254
+msgid "Select \"OpenRouter\" in General Settings and paste your key."
+msgstr "在常规设置中选择“OpenRouter”并粘贴您的密钥。"
+
+#: includes/class-tsbifw-admin.php:2255
+msgid ""
+"Recommended model: \"google/gemini-embedding-2\" (Strategy 1) or \"google/"
+"gemini-2.5-flash\" (Strategy 2)."
+msgstr ""
+"推荐模型：\"google/gemini-embedding-2\"（策略 1）或 \"google/gemini-2.5-flash"
+"\"（策略 2）。"
+
+#: includes/class-tsbifw-admin.php:2260 includes/class-tsbifw-admin.php:2344
+#: includes/class-tsbifw-admin.php:2366 includes/class-tsbifw-admin.php:2377
+#: includes/class-tsbifw-admin.php:2388 includes/class-tsbifw-admin.php:2441
+#: includes/class-tsbifw-admin.php:2452 includes/class-tsbifw-admin.php:2463
+#: includes/class-tsbifw-admin.php:2474 includes/class-tsbifw-admin.php:2485
+#: includes/class-tsbifw-admin.php:2496 includes/class-tsbifw-admin.php:2507
+#: includes/class-tsbifw-admin.php:2518 includes/class-tsbifw-admin.php:2529
+msgid "Strategy 1 (2-Step) & Strategy 2"
+msgstr "策略 1（两步流程）与策略 2"
+
+#: includes/class-tsbifw-admin.php:2264
+msgid "Sign in to platform.openai.com and add billing credit if needed."
+msgstr "登录 platform.openai.com，如有需要请充值计费额度。"
+
+#: includes/class-tsbifw-admin.php:2265
+msgid "Navigate to API Keys, click \"Create new secret key\", and copy it."
+msgstr "前往 API Keys，点击“Create new secret key”并复制密钥。"
+
+#: includes/class-tsbifw-admin.php:2266
+msgid ""
+"Select \"OpenAI Direct\" and paste your key into the OpenAI API Key field."
+msgstr "选择“OpenAI Direct”，并将密钥粘贴到 OpenAI API 密钥输入框。"
+
+#: includes/class-tsbifw-admin.php:2267
+msgid ""
+"Use Strategy 2 with \"gpt-4o-mini\" for single-call matching, or Strategy 1 "
+"for 2-step Vision-to-Vector (\"gpt-4o-mini\" + \"text-embedding-3-small\")."
+msgstr ""
+"单次调用匹配可使用策略 2 搭配 \"gpt-4o-mini\"，或使用策略 1 的两步视觉转向量"
+"流程（\"gpt-4o-mini\" + \"text-embedding-3-small\"）。"
+
+#: includes/class-tsbifw-admin.php:2272
+msgid "Strategy 1 & 2 (Free Tier Available)"
+msgstr "策略 1 与策略 2（提供免费额度）"
+
+#: includes/class-tsbifw-admin.php:2276
+msgid "Visit Google AI Studio and sign in with your Google account."
+msgstr "访问 Google AI Studio 并使用您的 Google 账号登录。"
+
+#: includes/class-tsbifw-admin.php:2277
+msgid "Click \"Create API key\" and select or create a Google Cloud project."
+msgstr "点击“Create API key”，选择或创建一个 Google Cloud 项目。"
+
+#: includes/class-tsbifw-admin.php:2278
+msgid "Select \"Google Gemini Direct\" and paste your API key."
+msgstr "选择“Google Gemini Direct”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2279
+msgid ""
+"Recommended model: \"gemini-embedding-2\" (Strategy 1) or \"gemini-2.5-flash"
+"\" (Strategy 2)."
+msgstr ""
+"推荐模型：\"gemini-embedding-2\"（策略 1）或 \"gemini-2.5-flash\"（策略 2）。"
+
+#: includes/class-tsbifw-admin.php:2284
+msgid "Strategy 1 Only (10M Free Tokens)"
+msgstr "仅支持策略 1（1000 万免费 Token）"
+
+#: includes/class-tsbifw-admin.php:2288
+msgid ""
+"Open jina.ai/embeddings and create a free account (no credit card required "
+"for 10M free tokens)."
+msgstr ""
+"访问 jina.ai/embeddings 并创建免费账户（1000 万免费 Token 无需绑定信用卡）。"
+
+#: includes/class-tsbifw-admin.php:2289
+msgid "Copy your API key from the Jina AI dashboard."
+msgstr "从 Jina AI 控制台复制您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2290
+msgid ""
+"Select \"Jina AI\" in General Settings with Strategy 1 (Multimodal Vector "
+"Embeddings)."
+msgstr "在常规设置中选择“Jina AI”，并将策略设为策略 1（多模态向量嵌入）。"
+
+#: includes/class-tsbifw-admin.php:2291
+msgid ""
+"Recommended model: \"jina-clip-v2\" or \"jina-embeddings-v5-omni-small\"."
+msgstr "推荐模型：\"jina-clip-v2\" 或 \"jina-embeddings-v5-omni-small\"。"
+
+#: includes/class-tsbifw-admin.php:2296
+msgid "Strategy 1 Only (200M Free Tokens)"
+msgstr "仅支持策略 1（2 亿免费 Token）"
+
+#: includes/class-tsbifw-admin.php:2300
+msgid "Sign up at dash.voyageai.com to receive 200M free tokens."
+msgstr "在 dash.voyageai.com 注册即可获赠 2 亿免费 Token。"
+
+#: includes/class-tsbifw-admin.php:2301
+msgid "Generate an API key from your Voyage AI console."
+msgstr "在您的 Voyage AI 控制台生成 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2302
+msgid "Select \"Voyage AI\" in General Settings with Strategy 1."
+msgstr "在常规设置中选择“Voyage AI”并使用策略 1。"
+
+#: includes/class-tsbifw-admin.php:2303
+msgid "Recommended model: \"voyage-multimodal-3.5\"."
+msgstr "推荐模型：\"voyage-multimodal-3.5\"。"
+
+#: includes/class-tsbifw-admin.php:2308
+msgid "Strategy 1 Only"
+msgstr "仅支持策略 1"
+
+#: includes/class-tsbifw-admin.php:2312
+msgid "Log in at dashboard.cohere.com and open API Keys."
+msgstr "登录 dashboard.cohere.com 并打开 API Keys 页面。"
+
+#: includes/class-tsbifw-admin.php:2313
+msgid "Copy a Trial key (1,000 calls/month) or Production key."
+msgstr "复制 Trial 密钥（每月 1,000 次调用）或 Production 生产密钥。"
+
+#: includes/class-tsbifw-admin.php:2314
+msgid "Select \"Cohere\" in General Settings with Strategy 1."
+msgstr "在常规设置中选择“Cohere”并使用策略 1。"
+
+#: includes/class-tsbifw-admin.php:2315
+msgid "Recommended model: \"embed-v4.0\"."
+msgstr "推荐模型：\"embed-v4.0\"。"
+
+#: includes/class-tsbifw-admin.php:2320 includes/class-tsbifw-admin.php:2432
+msgid "Strategy 2 Only (Free Tier Available)"
+msgstr "仅支持策略 2（提供免费额度）"
+
+#: includes/class-tsbifw-admin.php:2324
+msgid "Sign in at console.groq.com and open API Keys."
+msgstr "登录 console.groq.com 并打开 API Keys 页面。"
+
+#: includes/class-tsbifw-admin.php:2325
+msgid "Click \"Create API Key\" and paste it into the Groq API Key field."
+msgstr "点击“Create API Key”并将密钥粘贴到 Groq API 密钥栏。"
+
+#: includes/class-tsbifw-admin.php:2326
+msgid ""
+"Set Search Strategy to \"Strategy 2: Vision-to-Text Description Search"
+"\" (Groq does not offer an embeddings endpoint)."
+msgstr ""
+"将搜索策略设为“策略 2：视觉转文本描述搜索”（Groq 不提供向量嵌入接口）。"
+
+#: includes/class-tsbifw-admin.php:2327
+msgid "Recommended model: \"meta-llama/llama-4-scout-17b-16e-instruct\"."
+msgstr "推荐模型：\"meta-llama/llama-4-scout-17b-16e-instruct\"。"
+
+#: includes/class-tsbifw-admin.php:2336
+msgid "Sign in to your AvalAI panel and top up your credit if needed."
+msgstr "登录您的 AvalAI 控制台，如有需要请充值额度。"
+
+#: includes/class-tsbifw-admin.php:2337
+msgid ""
+"Create an API key from your dashboard and paste it into the AvalAI API Key "
+"field."
+msgstr "在控制台中创建 API 密钥，并粘贴到 AvalAI API 密钥字段中。"
+
+#: includes/class-tsbifw-admin.php:2338
+msgid ""
+"For Strategy 1, choose \"gemini-embedding-2\" (uses native multimodal :"
+"embedContent)."
+msgstr ""
+"使用策略 1 时，请选择 \"gemini-embedding-2\"（调用原生多模态 :embedContent 接"
+"口）。"
+
+#: includes/class-tsbifw-admin.php:2339
+msgid ""
+"For Strategy 2, choose \"gemini-2.5-flash\", \"gpt-4o-mini\", or any vision "
+"model returned in the dropdown."
+msgstr ""
+"使用策略 2 时，可选择 \"gemini-2.5-flash\"、\"gpt-4o-mini\" 或下拉列表中的其"
+"他视觉模型。"
+
+#: includes/class-tsbifw-admin.php:2348
+msgid "Sign in to gapgpt.app and create an API key in your developer panel."
+msgstr "登录 gapgpt.app 并在开发者面板中创建 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2349
+msgid "Select \"GapGPT\" in General Settings and paste your API key."
+msgstr "在常规设置中选择“GapGPT”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2350
+msgid ""
+"Recommended: Strategy 2 with \"gpt-4o-mini\" or Strategy 1 (2-step Vision-to-"
+"Vector with \"gpt-4o-mini\" + \"text-embedding-3-small\")."
+msgstr ""
+"推荐配置：策略 2 搭配 \"gpt-4o-mini\"，或策略 1（两步流程 \"gpt-4o-mini\" + "
+"\"text-embedding-3-small\"）。"
+
+#: includes/class-tsbifw-admin.php:2355
+msgid "Strategy 1 & 2 (Free Credits Available)"
+msgstr "策略 1 与策略 2（提供免费额度）"
+
+#: includes/class-tsbifw-admin.php:2359
+msgid "Sign in at build.nvidia.com and generate an nvapi-... key."
+msgstr "登录 build.nvidia.com 并生成一个 nvapi-... 密钥。"
+
+#: includes/class-tsbifw-admin.php:2360
+msgid "Select \"NVIDIA NIM\" in General Settings and paste your key."
+msgstr "在常规设置中选择“NVIDIA NIM”并粘贴您的密钥。"
+
+#: includes/class-tsbifw-admin.php:2361
+msgid ""
+"Recommended: \"nvidia/llama-nemotron-embed-vl-1b-v2\" or \"nvidia/nvclip"
+"\" (Strategy 1) or \"meta/llama-3.2-11b-vision-instruct\" (Strategy 2)."
+msgstr ""
+"推荐模型：\"nvidia/llama-nemotron-embed-vl-1b-v2\" 或 \"nvidia/nvclip\"（策"
+"略 1），或 \"meta/llama-3.2-11b-vision-instruct\"（策略 2）。"
+
+#: includes/class-tsbifw-admin.php:2370
+msgid "Sign in at console.mistral.ai and create an API key."
+msgstr "登录 console.mistral.ai 并创建 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2371
+msgid "Select \"Mistral AI\" and paste your API key."
+msgstr "选择“Mistral AI”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2372
+msgid ""
+"Recommended: \"pixtral-12b-2409\" (Strategy 2) or \"mistral-embed\" + "
+"\"pixtral-12b-2409\" (Strategy 1 2-step)."
+msgstr ""
+"推荐模型：\"pixtral-12b-2409\"（策略 2）或 \"mistral-embed\" + "
+"\"pixtral-12b-2409\"（策略 1 两步流程）。"
+
+#: includes/class-tsbifw-admin.php:2381
+msgid "Create an account at together.ai and copy your API key."
+msgstr "在 together.ai 注册账户并复制您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2382
+msgid "Select \"Together AI\" and paste your key into the API Key field."
+msgstr "选择“Together AI”并将密钥粘贴到 API 密钥框中。"
+
+#: includes/class-tsbifw-admin.php:2383
+msgid ""
+"Recommended: \"meta-llama/Llama-3.2-11B-Vision-Instruct-Turbo\" (Strategy 2) "
+"or pair with \"BAAI/bge-base-en-v1.5\" (Strategy 1)."
+msgstr ""
+"推荐配置：\"meta-llama/Llama-3.2-11B-Vision-Instruct-Turbo\"（策略 2），或配"
+"合 \"BAAI/bge-base-en-v1.5\"（策略 1）。"
+
+#: includes/class-tsbifw-admin.php:2392
+msgid ""
+"Sign in at fireworks.ai and create an API key under Account -> API Keys."
+msgstr "登录 fireworks.ai 并在 Account -> API Keys 下创建 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2393
+msgid "Select \"Fireworks AI\" and paste your key."
+msgstr "选择“Fireworks AI”并粘贴您的密钥。"
+
+#: includes/class-tsbifw-admin.php:2394
+msgid ""
+"Recommended: \"accounts/fireworks/models/llama-v3p2-11b-vision-instruct"
+"\" (Strategy 2)."
+msgstr ""
+"推荐模型：\"accounts/fireworks/models/llama-v3p2-11b-vision-instruct\"（策略 "
+"2）。"
+
+#: includes/class-tsbifw-admin.php:2399
+msgid "Strategy 1 Only (Native Multimodal)"
+msgstr "仅支持策略 1（原生多模态）"
+
+#: includes/class-tsbifw-admin.php:2403
+msgid "Sign up at twelvelabs.io and copy your x-api-key from Settings."
+msgstr "在 twelvelabs.io 注册并从 Settings 中复制您的 x-api-key。"
+
+#: includes/class-tsbifw-admin.php:2404
+msgid ""
+"Select \"TwelveLabs (Marengo)\" with Strategy 1 (Multimodal Vector "
+"Embeddings)."
+msgstr "选择“TwelveLabs (Marengo)”并搭配策略 1（多模态向量嵌入）。"
+
+#: includes/class-tsbifw-admin.php:2405
+msgid "Recommended model: \"marengo3.5\"."
+msgstr "推荐模型：\"marengo3.5\"。"
+
+#: includes/class-tsbifw-admin.php:2410 includes/class-tsbifw-admin.php:2421
+msgid "Strategy 2 Only"
+msgstr "仅支持策略 2"
+
+#: includes/class-tsbifw-admin.php:2414
+msgid "Log in at console.x.ai and create an API key."
+msgstr "登录 console.x.ai 并创建 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2415
+msgid ""
+"Select \"xAI (Grok)\" and set Search Strategy to Strategy 2 (Vision-to-Text)."
+msgstr "选择“xAI (Grok)”并将搜索策略设为策略 2（视觉转文本）。"
+
+#: includes/class-tsbifw-admin.php:2416
+msgid "Recommended model: \"grok-2-vision-1212\" or \"grok-4.7\"."
+msgstr "推荐模型：\"grok-2-vision-1212\" 或 \"grok-4.7\"。"
+
+#: includes/class-tsbifw-admin.php:2425
+msgid ""
+"Open Alibaba Cloud Model Studio (Singapore / Intl region) and create an API "
+"key."
+msgstr ""
+"打开阿里云百炼国际站 Alibaba Cloud Model Studio（新加坡 / 国际区）并创建 API "
+"Key。"
+
+#: includes/class-tsbifw-admin.php:2426
+msgid ""
+"Select \"Alibaba Cloud (Qwen DashScope)\" and set Search Strategy to "
+"Strategy 2."
+msgstr "选择“Alibaba Cloud (Qwen DashScope)”并将搜索策略设为策略 2。"
+
+#: includes/class-tsbifw-admin.php:2427
+msgid "Recommended model: \"qwen-vl-max\" or \"qwen2.5-vl-72b-instruct\"."
+msgstr "推荐模型：\"qwen-vl-max\" 或 \"qwen2.5-vl-72b-instruct\"。"
+
+#: includes/class-tsbifw-admin.php:2434
+msgid ""
+"Sign in to the Cloudflare Dashboard (Workers AI) and copy your Account ID "
+"from the overview right sidebar."
+msgstr ""
+"登录 Cloudflare 控制台（Workers AI）并从概览右侧边栏复制您的 Account ID。"
+
+#: includes/class-tsbifw-admin.php:2435
+msgid ""
+"Create a Workers AI API Token under My Profile -> API Tokens and enter both "
+"fields."
+msgstr ""
+"在 My Profile -> API Tokens 下创建一个 Workers AI API 令牌并填写两个字段。"
+
+#: includes/class-tsbifw-admin.php:2436
+msgid ""
+"Set Search Strategy to Strategy 2 (Vision-to-Text) using \"@cf/meta/"
+"llama-3.2-11b-vision-instruct\"."
+msgstr ""
+"将搜索策略设为策略 2（视觉转文本），模型使用 \"@cf/meta/llama-3.2-11b-vision-"
+"instruct\"。"
+
+#: includes/class-tsbifw-admin.php:2445
+msgid ""
+"Activate AIaaS in your ArvanCloud panel and create a machine user API key."
+msgstr "在您的 ArvanCloud 控制面板中启用 AIaaS，并创建机器用户 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2446
+msgid ""
+"Select \"ArvanCloud AI\" and paste your key (the \"apikey\" Authorization "
+"prefix is handled automatically)."
+msgstr "选择“ArvanCloud AI”并粘贴密钥（\"apikey\" 鉴权前缀将自动处理）。"
+
+#: includes/class-tsbifw-admin.php:2447
+msgid ""
+"Recommended: Strategy 2 with \"gpt-4o-mini\" or Strategy 1 with \"gpt-4o-mini"
+"\" + \"text-embedding-3-large\"."
+msgstr ""
+"推荐配置：策略 2 使用 \"gpt-4o-mini\"，或策略 1 使用 \"gpt-4o-mini\" + "
+"\"text-embedding-3-large\"。"
+
+#: includes/class-tsbifw-admin.php:2456
+msgid ""
+"Sign in to metisai.ir and generate an API key from your developer dashboard."
+msgstr "登录 metisai.ir 并在开发者控制台生成 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2457
+msgid "Select \"MetisAI\" in General Settings and paste your API key."
+msgstr "在常规设置中选择“MetisAI”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2458
+msgid ""
+"Recommended: \"gpt-4o-mini\" or \"gemini-2.5-flash\" (Strategy 2), or pair "
+"with \"text-embedding-3-small\" (Strategy 1)."
+msgstr ""
+"推荐配置：\"gpt-4o-mini\" 或 \"gemini-2.5-flash\"（策略 2），或搭配 \"text-"
+"embedding-3-small\"（策略 1）。"
+
+#: includes/class-tsbifw-admin.php:2467
+msgid "Create an AI service in your Liara dashboard and copy your API key."
+msgstr "在 Liara 控制台创建一个 AI 服务并复制您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2468
+msgid ""
+"Select \"Liara AI\" in General Settings (uses prefixed models like \"openai/"
+"gpt-4o-mini\")."
+msgstr ""
+"在常规设置中选择“Liara AI”（使用带前缀的模型名，例如 \"openai/gpt-4o-mini"
+"\"）。"
+
+#: includes/class-tsbifw-admin.php:2469
+msgid ""
+"If Liara gives you a custom workspace Base URL, you can also select \"Custom "
+"OpenAI-Compatible\" and paste that URL."
+msgstr ""
+"如果 Liara 为您提供了自定义工作区 Base URL，您也可以选择“Custom OpenAI-"
+"Compatible”并粘贴该地址。"
+
+#: includes/class-tsbifw-admin.php:2478
+msgid "Log in to heroai.ir and create a Virtual API Key."
+msgstr "登录 heroai.ir 并创建一个虚拟 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2479
+msgid ""
+"Select \"HeroAI\" and paste your key (to use the iranapi.heroai.ir mirror, "
+"use Custom OpenAI-Compatible)."
+msgstr ""
+"选择“HeroAI”并粘贴密钥（如需使用 iranapi.heroai.ir 镜像，请选择 Custom "
+"OpenAI-Compatible）。"
+
+#: includes/class-tsbifw-admin.php:2480 includes/class-tsbifw-admin.php:2491
+#: includes/class-tsbifw-admin.php:2502 includes/class-tsbifw-admin.php:2513
+#: includes/class-tsbifw-admin.php:2524
+msgid ""
+"Recommended: \"gpt-4o-mini\" (Strategy 2) or \"gpt-4o-mini\" + \"text-"
+"embedding-3-small\" (Strategy 1)."
+msgstr ""
+"推荐配置：\"gpt-4o-mini\"（策略 2）或 \"gpt-4o-mini\" + \"text-embedding-3-"
+"small\"（策略 1）。"
+
+#: includes/class-tsbifw-admin.php:2489
+msgid "Sign in to talkbot.ir, activate an API plan, and copy your API key."
+msgstr "登录 talkbot.ir，启用 API 套餐并复制您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2490
+msgid "Select \"TalkBot\" in General Settings and paste your API key."
+msgstr "在常规设置中选择“TalkBot”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2500
+msgid "Create an API key in your cupai.ir panel."
+msgstr "在您的 cupai.ir 面板中创建 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2501
+msgid "Select \"CupAI\" in General Settings and paste your API key."
+msgstr "在常规设置中选择“CupAI”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2511
+msgid "Sign in at hushang.cloud and generate an API key."
+msgstr "登录 hushang.cloud 并生成 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2512
+msgid "Select \"Hooshang\" in General Settings and paste your API key."
+msgstr "在常规设置中选择“Hooshang”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2522
+msgid "Create an API key from your Hormouz dashboard."
+msgstr "从您的 Hormouz 控制台创建 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2523
+msgid "Select \"Hormouz\" in General Settings and paste your API key."
+msgstr "在常规设置中选择“Hormouz”并粘贴您的 API 密钥。"
+
+#: includes/class-tsbifw-admin.php:2533
+msgid ""
+"Select \"Custom OpenAI-Compatible (Ollama / Custom)\" in General Settings."
+msgstr "在常规设置中选择“Custom OpenAI-Compatible (Ollama / Custom)”。"
+
+#: includes/class-tsbifw-admin.php:2534
+msgid ""
+"Click \"Ollama (Local)\" or enter any custom OpenAI-compatible /v1 Base URL "
+"(HTTPS required remotely; HTTP allowed for localhost)."
+msgstr ""
+"点击“Ollama（本地）”或输入任意兼容 OpenAI 的 /v1 Base URL（远程地址须为 "
+"HTTPS；localhost 可使用 HTTP）。"
+
+#: includes/class-tsbifw-admin.php:2535
+msgid ""
+"For local Ollama, use http://localhost:11434/v1 (API key can be left blank) "
+"and enter your pulled vision/embedding model names in Custom Model Overrides."
+msgstr ""
+"本地 Ollama 请填写 http://localhost:11434/v1（API 密钥可留空），并在“自定义模"
+"型覆盖”中输入已拉取的视觉或向量模型名称。"
+
+#: includes/class-tsbifw-admin.php:2541
+msgid "AI Provider Setup Guide"
+msgstr "AI 服务商配置指南"
+
+#: includes/class-tsbifw-admin.php:2543
+msgid ""
+"Follow the setup instructions below for your chosen AI provider, then save "
+"your credentials under General Settings and index your products in the "
+"Product Indexer tab."
+msgstr ""
+"请按照下方步骤配置您选择的 AI 服务商，随后在“常规设置”中保存凭据，并前往“商品"
+"索引器”选项卡索引商品。"
+
+#: includes/class-tsbifw-admin.php:2547
+msgid "Model Selection Help"
+msgstr "模型选择说明"
+
+#: includes/class-tsbifw-admin.php:2550
+msgid "Embeddings Model"
+msgstr "向量嵌入模型（Embeddings）"
+
+#: includes/class-tsbifw-admin.php:2551
+msgid ""
+"Converts product images into numerical vectors (e.g. Gemini Embedding 2, "
+"Jina CLIP v2, Voyage Multimodal 3.5, Cohere Embed v4)."
+msgstr ""
+"将商品图片转换为数值向量（例如 Gemini Embedding 2、Jina CLIP v2、Voyage "
+"Multimodal 3.5、Cohere Embed v4）。"
+
+#: includes/class-tsbifw-admin.php:2554
+msgid "Vision Model"
+msgstr "视觉模型（Vision）"
+
+#: includes/class-tsbifw-admin.php:2555
+msgid ""
+"Used by Strategy 2 (and Step 1 of Vision-to-Vector gateways like OpenAI/"
+"GapGPT) to generate detailed visual keywords."
+msgstr ""
+"由策略 2（以及 OpenAI/GapGPT 等视觉转向量网关的第 1 步）用于提取精细的图像视"
+"觉关键词。"
+
+#: includes/class-tsbifw-admin.php:2568
+msgid "ACTIVE"
+msgstr "当前启用"
+
+#: includes/class-tsbifw-api.php:588
+msgid "Image file path not found or does not exist on disk."
+msgstr "未找到图片文件路径，或磁盘上不存在该文件。"
+
+#: includes/class-tsbifw-api.php:609
+msgid "Image file is empty (0 bytes)."
+msgstr "图片文件为空（0 字节）。"
+
+#: includes/class-tsbifw-api.php:623
+msgid "Uploaded file not found on disk."
+msgstr "在磁盘上未找到上传的文件。"
+
+#: includes/class-tsbifw-api.php:628
+msgid "Uploaded file is empty (0 bytes)."
+msgstr "上传的文件为空（0 字节）。"
+
+#. translators: 1: Current size in MB, 2: Max allowed size in MB.
+#: includes/class-tsbifw-api.php:640
+#, php-format
+msgid ""
+"Uploaded image is too large (%1$.2f MB). Maximum allowed size is %2$d MB."
+msgstr "上传的图片过大（%1$.2f MB），允许的最大大小为 %2$d MB。"
+
+#: includes/class-tsbifw-api.php:649
+msgid "Unable to read image dimensions or invalid image file."
+msgstr "无法读取图片尺寸或图片文件无效。"
+
+#: includes/class-tsbifw-api.php:652
+msgid "Image dimensions exceed the allowed limit (max 6000x6000px)."
+msgstr "图片尺寸超出允许上限（最大 6000x6000 像素）。"
+
+#: includes/class-tsbifw-api.php:672
+msgid "Could not create temporary file for image processing."
+msgstr "无法创建用于图片处理的临时文件。"
+
+#: includes/class-tsbifw-api.php:689
+msgid "Failed to read image content."
+msgstr "读取图片内容失败。"
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:712
+#, php-format
+msgid ""
+"%s does not provide an embeddings endpoint. Please switch Search Strategy to "
+"Strategy 2 (Vision-to-Text) in settings."
+msgstr ""
+"%s 不提供向量嵌入接口，请在设置中将搜索策略切换为策略 2（视觉转文本）。"
+
+#. translators: %s: Gateway label.
+#: includes/class-tsbifw-api.php:721 includes/class-tsbifw-api.php:976
+#, php-format
+msgid "%s API Key is missing. Please configure it in WooCommerce settings."
+msgstr "缺少 %s API 密钥，请在 WooCommerce 设置中进行配置。"
+
+#: includes/class-tsbifw-api.php:725 includes/class-tsbifw-api.php:980
+msgid ""
+"Custom OpenAI-Compatible Base URL is missing or invalid. Please configure a "
+"valid HTTPS (or localhost) URL in settings."
+msgstr ""
+"自定义 OpenAI 兼容 Base URL 缺失或无效，请在设置中配置有效的 HTTPS（或 "
+"localhost）地址。"
+
+#: includes/class-tsbifw-api.php:943
+msgid "Failed to extract embedding vector from API response."
+msgstr "未能从 API 响应中提取向量嵌入数据。"
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:967
+#, php-format
+msgid ""
+"%s is an embeddings-only provider and does not support Vision-to-Text chat. "
+"Please switch Search Strategy to Strategy 1 (Vector Embeddings)."
+msgstr ""
+"%s 仅提供向量嵌入接口，不支持视觉转文本对话，请切换至策略 1（向量嵌入）。"
+
+#: includes/class-tsbifw-api.php:984
+msgid ""
+"Cloudflare Account ID is missing. Please configure it in WooCommerce "
+"settings."
+msgstr "缺少 Cloudflare Account ID，请在 WooCommerce 设置中进行配置。"
+
+#: includes/class-tsbifw-api.php:1051
+msgid "Failed to extract text description from API response."
+msgstr "未能从 API 响应中提取文本描述。"
+
+#: includes/class-tsbifw-api.php:1071
+msgid "Unknown API error."
+msgstr "未知 API 错误。"
+
+#. translators: 1: Gateway, 2: API Error Code, 3: Error message.
+#: includes/class-tsbifw-api.php:1083
+#, php-format
+msgid "%1$s API Error [Code %2$s]: %3$s"
+msgstr "%1$s API 错误 [代码 %2$s]：%3$s"
+
+#: includes/class-tsbifw-api.php:1106
+msgid "Unknown AI provider gateway."
+msgstr "未知的 AI 服务商网关。"
+
+#: includes/class-tsbifw-api.php:1115
+msgid ""
+"Custom OpenAI-Compatible Base URL is missing or invalid. Please enter a "
+"valid HTTPS (or localhost) URL."
+msgstr ""
+"自定义 OpenAI 兼容 Base URL 缺失或无效，请输入有效的 HTTPS（或 localhost）地"
+"址。"
+
+#: includes/class-tsbifw-api.php:1124
+msgid "Cloudflare Account ID is missing. Please enter your Account ID first."
+msgstr "缺少 Cloudflare Account ID，请先输入您的账户 ID。"
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:1134
+#, php-format
+msgid "%s API Key is missing. Please enter an API key first."
+msgstr "缺少 %s API 密钥，请先输入 API 密钥。"
+
+#. translators: %s: Gateway display label.
+#: includes/class-tsbifw-api.php:1158
+#, php-format
+msgid ""
+"Could not connect to %s. Check your network, Base URL, and SSL configuration."
+msgstr "无法连接到 %s。请检查您的网络、Base URL 及 SSL 配置。"
+
+#. translators: 1: Gateway label, 2: Latency in milliseconds.
+#: includes/class-tsbifw-api.php:1176
+#, php-format
+msgid "Connected to %1$s (%2$d ms)."
+msgstr "已连接到 %1$s（%2$d 毫秒）。"
+
+#: includes/class-tsbifw-indexer.php:122
+msgid "Invalid product ID."
+msgstr "无效的商品 ID。"
+
+#: includes/class-tsbifw-indexer.php:146
+msgid "Strategy 1: Image Embeddings"
+msgstr "策略 1：图像向量嵌入"
+
+#. translators: 1: Metadata key changed, 2: Product ID
+#: includes/class-tsbifw-indexer.php:246
+#, php-format
+msgid ""
+"Product image metadata changed (%1$s) for product ID %2$d. Queued for "
+"background indexing."
+msgstr "商品 ID %2$d 的图片元数据已变更（%1$s），已加入后台索引队列。"
+
+#. translators: 1: Metadata key deleted, 2: Product ID
+#: includes/class-tsbifw-indexer.php:288
+#, php-format
+msgid ""
+"Product image metadata deleted (%1$s) for product ID %2$d. Queued for "
+"background indexing."
+msgstr "商品 ID %2$d 的图片元数据已删除（%1$s），已加入后台索引队列。"
+
+#: includes/class-tsbifw-indexer.php:446
+msgid "All product embeddings and indexing metadata cleared successfully."
+msgstr "所有商品向量嵌入及索引元数据已成功清除。"
+
+#: includes/class-tsbifw-indexer.php:471
+msgid "Strategy 2: Vision-to-Text Description Search"
+msgstr "策略 2：视觉转文本描述搜索"
+
+#: includes/class-tsbifw-indexer.php:681
+msgid "Index with Searchips AI"
+msgstr "使用 Searchips AI 建立索引"
+
+#. translators: %d: number of products processed
+#: includes/class-tsbifw-indexer.php:770
+#, php-format
+msgid "Searchips AI successfully indexed %d product."
+msgid_plural "Searchips AI successfully indexed %d products."
+msgstr[0] "Searchips AI 已成功索引 %d 个商品。"
+
+#. translators: %d: number of products queued
+#: includes/class-tsbifw-indexer.php:774
+#, php-format
+msgid "%d additional product queued for background indexing."
+msgid_plural "%d additional products queued for background indexing."
+msgstr[0] "另有 %d 个商品已加入后台索引队列。"
+
+#: includes/class-tsbifw-search.php:165
+msgid "Laser line"
+msgstr "激光线"
+
+#: includes/class-tsbifw-search.php:254 includes/class-tsbifw-search.php:717
+#: includes/class-tsbifw-search.php:754
+msgctxt "default search term for visual search"
+msgid "image-search"
+msgstr "以图搜商品"
+
+#: includes/class-tsbifw-search.php:329
+msgid "Search for:"
+msgstr "搜索："
+
+#: includes/class-tsbifw-search.php:331
+msgid "Search products&hellip;"
+msgstr "搜索商品&hellip;"
+
+#: includes/class-tsbifw-search.php:336
+msgid "Search"
+msgstr "搜索"
+
+#: includes/class-tsbifw-search.php:396
+msgid "Forbidden: administrator access required."
+msgstr "禁止访问：需要管理员权限。"
+
+#: includes/class-tsbifw-search.php:422
+msgid "Forbidden: invalid security token."
+msgstr "禁止访问：安全令牌无效。"
+
+#: includes/class-tsbifw-search.php:435
+msgid "Too many search requests. Please wait a minute and try again."
+msgstr "搜索请求过于频繁，请稍等一分钟后再试。"
+
+#: includes/class-tsbifw-search.php:454
+msgid "No image file uploaded in the request."
+msgstr "请求中未上传图片文件。"
+
+#: includes/class-tsbifw-search.php:463
+msgid "Invalid uploaded file."
+msgstr "上传的文件无效。"
+
+#. translators: 1: Current size in MB, 2: Max allowed size in MB
+#: includes/class-tsbifw-search.php:479
+#, php-format
+msgid ""
+"Uploaded image is invalid or exceeds the maximum allowed size (%1$d MB)."
+msgstr "上传的图片无效或超出允许的最大大小（%1$d MB）。"
+
+#: includes/class-tsbifw-search.php:499
+msgid ""
+"Unsupported image format. Please upload a valid JPEG, PNG, or WEBP image."
+msgstr "不支持的图片格式，请上传有效的 JPEG、PNG 或 WEBP 图片。"
+
+#: includes/class-tsbifw-search.php:509
+msgid ""
+"Invalid image or image dimensions exceed the allowed limit (max 6000x6000px)."
+msgstr "图片无效或尺寸超出允许上限（最大 6000x6000 像素）。"
+
+#: includes/class-tsbifw-search.php:631
+msgid "Forbidden."
+msgstr "禁止访问。"
+
+#: searchips-search-by-image-for-woocommerce.php:173
+msgid "Core API module is not loaded."
+msgstr "核心 API 模块尚未加载。"
+
+#: searchips-search-by-image-for-woocommerce.php:198
+msgid ""
+"Searchips Search By Image for WooCommerce requires WooCommerce to be "
+"installed and active."
+msgstr "Searchips WooCommerce 以图搜商品插件需要安装并激活 WooCommerce。"
+
+#. Description of the plugin/theme
+msgid ""
+"Enable customers to search WooCommerce products using images powered by 26 "
+"AI providers (OpenRouter, OpenAI, Gemini, Jina AI, Voyage AI, Cohere, Groq, "
+"AvalAI, GapGPT, NVIDIA NIM, Mistral AI, Together AI, Fireworks AI, "
+"TwelveLabs, xAI, Alibaba DashScope, Cloudflare Workers AI, ArvanCloud AI, "
+"MetisAI, Liara AI, HeroAI, TalkBot, CupAI, Hooshang, Hormouz, and Custom "
+"Ollama/OpenAI-Compatible endpoints)."
+msgstr ""
+"支持顾客通过图片搜索 WooCommerce 商品，内置 26 家 AI 服务商接口（OpenRouter、"
+"OpenAI、Gemini、Jina AI、Voyage AI、Cohere、Groq、AvalAI、GapGPT、NVIDIA "
+"NIM、Mistral AI、Together AI、Fireworks AI、TwelveLabs、xAI、阿里云百炼 "
+"DashScope、Cloudflare Workers AI、ArvanCloud AI、MetisAI、Liara AI、HeroAI、"
+"TalkBot、CupAI、Hooshang、Hormouz 及自定义 Ollama / OpenAI 兼容接口）。"
+
+#. Author of the plugin/theme
+msgid "micromax"
+msgstr "micromax"

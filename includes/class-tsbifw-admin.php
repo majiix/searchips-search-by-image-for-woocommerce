@@ -2430,10 +2430,8 @@ class TSBIFW_Admin {
 			'cloudflare' => array(
 				'title'   => 'Cloudflare Workers AI',
 				'badge'   => __( 'Strategy 2 Only (Free Tier Available)', 'searchips-search-by-image-for-woocommerce' ),
-				'url'     => 'https://dash.cloudflare.com/',
-				'link'    => 'dash.cloudflare.com',
 				'steps'   => array(
-					__( 'Copy your Cloudflare Account ID from the dashboard overview right sidebar.', 'searchips-search-by-image-for-woocommerce' ),
+					__( 'Sign in to the Cloudflare Dashboard (Workers AI) and copy your Account ID from the overview right sidebar.', 'searchips-search-by-image-for-woocommerce' ),
 					__( 'Create a Workers AI API Token under My Profile -> API Tokens and enter both fields.', 'searchips-search-by-image-for-woocommerce' ),
 					__( 'Set Search Strategy to Strategy 2 (Vision-to-Text) using "@cf/meta/llama-3.2-11b-vision-instruct".', 'searchips-search-by-image-for-woocommerce' ),
 				),
@@ -2573,7 +2571,9 @@ class TSBIFW_Admin {
 						</div>
 						<div style="margin-bottom: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
 							<span style="display: inline-block; padding: 2px 8px; font-size: 11px; font-weight: 600; background: #e0e7ff; color: #3730a3; border-radius: 4px;"><?php echo esc_html( $guide['badge'] ); ?></span>
-							<a href="<?php echo esc_url( $guide['url'] ); ?>" target="_blank" rel="noopener noreferrer" style="font-size: 12px;"><?php echo esc_html( $guide['link'] ); ?> &rarr;</a>
+							<?php if ( ! empty( $guide['url'] ) && ! empty( $guide['link'] ) ) : ?>
+								<a href="<?php echo esc_url( $guide['url'] ); ?>" target="_blank" rel="noopener noreferrer" style="font-size: 12px;"><?php echo esc_html( $guide['link'] ); ?> &rarr;</a>
+							<?php endif; ?>
 						</div>
 						<ol style="margin: 0; padding-left: 18px; color: #334155; font-size: 12.5px; line-height: 1.55;">
 							<?php foreach ( $guide['steps'] as $step ) : ?>
