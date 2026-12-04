@@ -401,5 +401,101 @@ $hmz_conn = $api->test_connection( 'hormouz', 'hmz-key' );
 tsbifw_assert_true( is_array( $hmz_conn ) && 'hormouz' === $hmz_conn['gateway'], 'Hormouz test_connection succeeds on 200' );
 tsbifw_assert_same( 'https://api.hormouz.net/v1/models', $GLOBALS['tsbifw_test_http_calls'][0]['url'], 'Hormouz test_connection hits api.hormouz.net/v1/models' );
 
+// --- Streaming calculate_vector_scores tests ---
+if ( ! defined( 'ARRAY_A' ) ) {
+	define( 'ARRAY_A', 'ARRAY_A' );
+}
+if ( ! defined( 'OBJECT' ) ) {
+	define( 'OBJECT', 'OBJECT' );
+}
+if ( ! function_exists( 'is_serialized' ) ) {
+	function is_serialized( $data ) {
+		if ( ! is_string( $data ) ) {
+			return false;
+		}
+		$data = trim( $data );
+		return 'N;' === $data || ( strlen( $data ) >= 4 && ':' === $data[1] && preg_match( '/^[aObis]:/', $data ) );
+	}
+}
+require_once dirname( __DIR__ ) . '/includes/class-tsbifw-search.php';
+
+$tsbifw_search_ref = new ReflectionClass( 'TSBIFW_Search' );
+$tsbifw_search     = $tsbifw_search_ref->newInstanceWithoutConstructor();
+$tsbifw_calc_ref   = new ReflectionMethod( 'TSBIFW_Search', 'calculate_vector_scores' );
+$tsbifw_calc_ref->setAccessible( true );
+
+tsbifw_assert_true( ! $tsbifw_search_ref->hasMethod( 'get_cached_catalog_vectors' ), 'get_cached_catalog_vectors method removed from TSBIFW_Search' );
+
+$mock_rows = array();
+for ( $i = 1; $i <= 205; $i++ ) {
+	$vec = ( 205 === $i ) ? array( 1.0, 0.0 ) : array( 0.0, 1.0 );
+	$payload = array(
+		array(
+			'id'     => $i * 10,
+			'vector' => $vec,
+		),
+	);
+	if ( 1 === $i ) {
+		$payload[] = array(
+			'id'     => 11,
+			'vector' => array( 0.8, 0.6 ),
+		);
+	}
+	$mock_rows[ $i ] = array(
+		'post_id'    => (string) $i,
+		'meta_value' => ( 2 === $i ) ? 'O:8:"stdClass":0:{}' : serialize( $payload ),
+	);
+}
+
+$wpdb = new class( $mock_rows ) {
+	public $postmeta = 'wp_postmeta';
+	public $posts    = 'wp_posts';
+	public $calls    = array();
+	private $rows;
+
+	public function __construct( $rows ) {
+		$this->rows = $rows;
+	}
+
+	public function prepare( $query, ...$args ) {
+		return array(
+			'last_post_id' => (int) $args[3],
+			'limit'        => (int) $args[4],
+		);
+	}
+
+	public function get_results( $prepared, $output = OBJECT ) {
+		$this->calls[] = $prepared;
+		$out           = array();
+		foreach ( $this->rows as $post_id => $row ) {
+			if ( $post_id > $prepared['last_post_id'] ) {
+				$out[] = $row;
+				if ( count( $out ) >= $prepared['limit'] ) {
+					break;
+				}
+			}
+		}
+		return $out;
+	}
+};
+$GLOBALS['wpdb'] = $wpdb;
+
+$GLOBALS['tsbifw_test_transients'] = array();
+$match_meta = array();
+$scores     = $tsbifw_calc_ref->invokeArgs( $tsbifw_search, array( array( 1.0, 0.0 ), 0.75, &$match_meta ) );
+
+tsbifw_assert_same( 2, count( $wpdb->calls ), 'calculate_vector_scores streams 205 rows in 2 cursor batches' );
+tsbifw_assert_same( array( 'last_post_id' => 0, 'limit' => 200 ), $wpdb->calls[0], 'First cursor batch starts at post_id > 0 with limit 200' );
+tsbifw_assert_same( array( 'last_post_id' => 200, 'limit' => 200 ), $wpdb->calls[1], 'Second cursor batch resumes at post_id > 200' );
+tsbifw_assert_same( array( 1, 205 ), array_keys( $scores ), 'calculate_vector_scores returns only products meeting threshold across batches' );
+tsbifw_assert_same( 11, $match_meta[1]['image_id'], 'calculate_vector_scores records best matching image_id' );
+tsbifw_assert_same( 2050, $match_meta[205]['image_id'], 'calculate_vector_scores records best image_id from second batch' );
+tsbifw_assert_true( ! array_key_exists( 'tsbifw_catalog_vectors', $GLOBALS['tsbifw_test_transients'] ), 'tsbifw_catalog_vectors transient is never written' );
+
+$empty_scores = $tsbifw_calc_ref->invokeArgs( $tsbifw_search, array( array( 0.0, 0.0 ), 0.5 ) );
+tsbifw_assert_same( array(), $empty_scores, 'calculate_vector_scores returns empty array for zero-norm query' );
+$nil_scores = $tsbifw_calc_ref->invokeArgs( $tsbifw_search, array( array(), 0.5 ) );
+tsbifw_assert_same( array(), $nil_scores, 'calculate_vector_scores returns empty array for empty query' );
+
 echo "\nTotal: {$total}, Failures: {$failures}\n";
 exit( $failures > 0 ? 1 : 0 );

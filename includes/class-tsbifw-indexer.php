@@ -455,8 +455,6 @@ class TSBIFW_Indexer {
 		delete_transient( 'tsbifw_cron_indexing_lock' );
 		wp_cache_delete( 'tsbifw_indexing_stats', 'tsbifw_cache' );
 		delete_transient( 'tsbifw_indexing_stats' );
-		wp_cache_delete( 'tsbifw_catalog_vectors', 'tsbifw_cache' );
-		delete_transient( 'tsbifw_catalog_vectors' );
 		wp_cache_delete( 'tsbifw_catalog_descriptions', 'tsbifw_cache' );
 		delete_transient( 'tsbifw_catalog_descriptions' );
 	}

@@ -777,30 +777,30 @@ class TSBIFW_Search {
 
 
 	/**
-	 * Retrieve cached catalog vectors with multi-tier caching (in-memory static -> persistent object cache -> transient -> db).
+	 * Calculate cosine similarity scores for all published products in streaming cursor batches.
 	 *
-	 * @return array Map of product ID => array of image vector data.
+	 * @param array $query_vector Query embedding vector.
+	 * @param float $threshold    Minimum similarity threshold.
+	 * @param array $match_meta   Optional by-reference array populated with best matching image_id per product.
+	 * @return array Map of product ID => similarity score.
 	 */
-	private function get_cached_catalog_vectors() {
-		static $memory_cache = null;
-		if ( null !== $memory_cache ) {
-			return $memory_cache;
+	private function calculate_vector_scores( $query_vector, $threshold, &$match_meta = array() ) {
+		if ( ! is_array( $query_vector ) || empty( $query_vector ) ) {
+			return array();
 		}
 
-		$cache_key = 'tsbifw_catalog_vectors';
-		$cached    = wp_cache_get( $cache_key, 'tsbifw_cache' );
-		if ( false === $cached ) {
-			$cached = get_transient( $cache_key );
+		$norm_query = 0.0;
+		foreach ( $query_vector as $v ) {
+			$norm_query += $v * $v;
 		}
-
-		if ( is_array( $cached ) ) {
-			$memory_cache = $cached;
-			return $memory_cache;
+		$norm_query = sqrt( $norm_query );
+		if ( $norm_query < 1e-10 ) {
+			return array();
 		}
 
 		global $wpdb;
-		$vectors      = array();
-		$batch_size   = 500;
+		$scores       = array();
+		$batch_size   = 200;
 		$last_post_id = 0;
 
 		do {
@@ -829,69 +829,46 @@ class TSBIFW_Search {
 				break;
 			}
 
+			$batch_count = count( $rows );
+
 			foreach ( $rows as $row ) {
-				$last_post_id = (int) $row['post_id'];
+				$post_id      = (int) $row['post_id'];
+				$last_post_id = $post_id;
 				$vector_list  = $this->safe_unserialize( $row['meta_value'] );
-				if ( is_array( $vector_list ) && ! empty( $vector_list ) ) {
-					$vectors[ $last_post_id ] = $vector_list;
+
+				if ( ! is_array( $vector_list ) || empty( $vector_list ) ) {
+					unset( $vector_list );
+					continue;
+				}
+
+				$max_score   = 0.0;
+				$best_img_id = 0;
+				foreach ( $vector_list as $img_data ) {
+					if ( isset( $img_data['vector'] ) && is_array( $img_data['vector'] ) ) {
+						$score = $this->cosine_similarity_fast( $query_vector, $norm_query, $img_data['vector'] );
+						if ( $score > $max_score ) {
+							$max_score   = $score;
+							$best_img_id = isset( $img_data['id'] ) ? (int) $img_data['id'] : 0;
+						}
+					}
+				}
+
+				unset( $vector_list );
+
+				if ( $max_score >= $threshold ) {
+					$scores[ $post_id ]     = $max_score;
+					$match_meta[ $post_id ] = array(
+						'image_id' => $best_img_id,
+					);
 				}
 			}
 
 			unset( $rows );
+
+			if ( $batch_count < $batch_size ) {
+				break;
+			}
 		} while ( true );
-
-		$memory_cache = $vectors;
-		wp_cache_set( $cache_key, $vectors, 'tsbifw_cache', 12 * HOUR_IN_SECONDS );
-		set_transient( $cache_key, $vectors, 12 * HOUR_IN_SECONDS );
-
-		return $memory_cache;
-	}
-
-	/**
-	 * Calculate cosine similarity scores for all published products using cached catalog vectors.
-	 *
-	 * @param array $query_vector Query embedding vector.
-	 * @param float $threshold    Minimum similarity threshold.
-	 * @param array $match_meta   Optional by-reference array populated with best matching image_id per product.
-	 * @return array Map of product ID => similarity score.
-	 */
-	private function calculate_vector_scores( $query_vector, $threshold, &$match_meta = array() ) {
-		if ( ! is_array( $query_vector ) || empty( $query_vector ) ) {
-			return array();
-		}
-
-		$norm_query = 0.0;
-		foreach ( $query_vector as $v ) {
-			$norm_query += $v * $v;
-		}
-		$norm_query = sqrt( $norm_query );
-		if ( $norm_query < 1e-10 ) {
-			return array();
-		}
-
-		$scores          = array();
-		$catalog_vectors = $this->get_cached_catalog_vectors();
-
-		foreach ( $catalog_vectors as $post_id => $vector_list ) {
-			$max_score   = 0.0;
-			$best_img_id = 0;
-			foreach ( $vector_list as $img_data ) {
-				if ( isset( $img_data['vector'] ) && is_array( $img_data['vector'] ) ) {
-					$score = $this->cosine_similarity_fast( $query_vector, $norm_query, $img_data['vector'] );
-					if ( $score > $max_score ) {
-						$max_score   = $score;
-						$best_img_id = isset( $img_data['id'] ) ? (int) $img_data['id'] : 0;
-					}
-				}
-			}
-
-			if ( $max_score >= $threshold ) {
-				$scores[ $post_id ]     = $max_score;
-				$match_meta[ $post_id ] = array(
-					'image_id' => $best_img_id,
-				);
-			}
-		}
 
 		return $scores;
 	}

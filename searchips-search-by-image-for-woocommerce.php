@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Searchips Search By Image for WooCommerce
  * Description: Enable customers to search WooCommerce products using images powered by 26 AI providers (OpenRouter, OpenAI, Gemini, Jina AI, Voyage AI, Cohere, Groq, AvalAI, GapGPT, NVIDIA NIM, Mistral AI, Together AI, Fireworks AI, TwelveLabs, xAI, Alibaba DashScope, Cloudflare Workers AI, ArvanCloud AI, MetisAI, Liara AI, HeroAI, TalkBot, CupAI, Hooshang, Hormouz, and Custom Ollama/OpenAI-Compatible endpoints).
- * Version:     2.0.0
+ * Version:     2.0.1
  * Author:      micromax
  * Text Domain: searchips-search-by-image-for-woocommerce
  * Domain Path: /languages
@@ -28,7 +28,7 @@ define( 'TSBIFW_INITIALIZED', true );
 
 // Define plugin constants.
 if ( ! defined( 'TSBIFW_VERSION' ) ) {
-	define( 'TSBIFW_VERSION', '2.0.0' );
+	define( 'TSBIFW_VERSION', '2.0.1' );
 }
 if ( ! defined( 'TSBIFW_PLUGIN_DIR' ) ) {
 	define( 'TSBIFW_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
