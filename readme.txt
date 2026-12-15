@@ -2,11 +2,11 @@
 Contributors: micromax2
 Tags: woocommerce, search, image search, search by image, vector search
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 5.0
 WC tested up to: 11.3
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -139,6 +139,9 @@ Search results inherit your site's WordPress Reading Settings ("Blog pages show 
 The plugin ships with English (`en_US` default) plus complete translations in Persian / Farsi (`fa_IR`), French (`fr_FR`), and Simplified Chinese (`zh_CN`), along with a `.pot` template for additional locales.
 
 == Changelog ==
+
+= 2.0.2 =
+* Verified compatibility with WordPress 7.2.
 
 = 2.0.1 =
 * Fixed PHP memory exhaustion during image search on large catalogs (4,000+ indexed products) by streaming and scoring `_tsbifw_vectors` in cursor batches of 200 instead of loading and caching all catalog vectors in memory.
